@@ -237,7 +237,7 @@ export default function BukuSakuView({ ui, uiLang }) {
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="inline-flex items-center gap-1.5 text-xs font-bold text-navy">
                       <Video className="w-4 h-4 text-orange" />
-                      Video Demonstrasi Orang Asli ({selected.id}.mp4)
+                      Video Demonstrasi Orang Asli
                     </span>
                     <a
                       href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`cara ${tr.judul} mandiri tutorial`)}`}
@@ -266,10 +266,10 @@ export default function BukuSakuView({ ui, uiLang }) {
                   ) : (
                     <div className="rounded-xl border-2 border-dashed border-navy/25 bg-surface p-5 text-center space-y-2.5">
                       <p className="text-sm font-bold text-navy">
-                        File video orang asli belum dipasang: <code className="bg-white px-2 py-0.5 rounded border text-orange">public/videos/buku-saku/{selected.id}.mp4</code>
+                        Video Demonstrasi Sedang dalam Tahap Produksi
                       </p>
                       <p className="text-xs text-secondary max-w-md mx-auto leading-relaxed">
-                        Rekam video pendek 10–15 detik dengan HP sesuai langkah di bawah lalu simpan dengan nama <strong>{selected.id}.mp4</strong> di folder tersebut — pemutar ini otomatis memutarnya dengan mode Jeda &amp; Pelan (0.5x) sinkron dengan instruktur suara.
+                        Saat ini Anda dapat mengikuti panduan langkah demi langkah melalui mode <strong>Animasi + Foto Real</strong> beserta instruktur suara, atau melihat referensi demonstrasi melalui tautan di bawah.
                       </p>
                       <div className="pt-1 flex flex-wrap justify-center gap-2">
                         <a
@@ -279,7 +279,7 @@ export default function BukuSakuView({ ui, uiLang }) {
                           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-navy text-white text-xs font-bold hover:opacity-95"
                         >
                           <ExternalLink className="w-3.5 h-3.5 text-orange" />
-                          Buka Video Demo Orang Asli di YouTube
+                          Lihat Referensi Video di YouTube
                         </a>
                         <button
                           type="button"
