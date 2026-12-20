@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Memakai baju agar tidak terbalik">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <path d="M280 155 L340 140 C365 175 435 175 460 140 L520 155 L600 245 L535 300 L495 260 V460 H305 V260 L265 300 L200 245 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="372" y="174" width="56" height="32" rx="8" fill="#F97316" stroke="#14294D" stroke-width="4"/>
+  <path d="M400 95 V148" stroke="#F97316" stroke-width="8" stroke-linecap="round"/>
+  <path d="M382 132 L400 152 L418 132" stroke="#F97316" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

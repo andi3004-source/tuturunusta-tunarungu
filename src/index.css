@@ -1,0 +1,235 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: only light;
+  --anim-scale: 1;
+}
+
+.anim-slow {
+  --anim-scale: 1.85;
+}
+
+.anim-paused * {
+  animation-play-state: paused !important;
+}
+
+/* Ensure all SVG animations pivot in exact viewBox coordinates */
+svg g[class*="anim-"],
+svg g[class*="sign-"],
+svg path[class*="anim-"],
+svg circle[class*="anim-"],
+svg ellipse[class*="anim-"],
+svg rect[class*="anim-"] {
+  transform-box: view-box;
+}
+
+/* Smooth educational motion keyframes for Buku Saku */
+@keyframes neckTilt {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(16deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-16deg); }
+}
+
+@keyframes shoulderRoll {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(0, -12px); }
+  50% { transform: translate(7px, -7px); }
+  75% { transform: translate(0, 5px); }
+}
+
+@keyframes armOpenLeft {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(-42deg); }
+}
+
+@keyframes armOpenRight {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(42deg); }
+}
+
+@keyframes kneeLiftA {
+  0%, 100% { transform: translateY(0); }
+  45%, 55% { transform: translateY(-30px); }
+}
+
+@keyframes kneeLiftB {
+  0%, 45% { transform: translateY(0); }
+  75%, 85% { transform: translateY(-30px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes punchRight {
+  0%, 100% { transform: translateX(0); }
+  45%, 55% { transform: translateX(38px); }
+}
+
+@keyframes sideStep {
+  0%, 100% { transform: translateX(-24px); }
+  50% { transform: translateX(24px); }
+}
+
+@keyframes wallPush {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes sitStand {
+  0%, 100% { transform: translateY(18px); }
+  50% { transform: translateY(-26px); }
+}
+
+@keyframes legExtend {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 65% { transform: rotate(-52deg); }
+}
+
+@keyframes balanceLift {
+  0%, 100% { transform: translateY(0); }
+  40%, 70% { transform: translateY(-24px); }
+}
+
+@keyframes sideBend {
+  0%, 100% { transform: rotate(0deg); }
+  35% { transform: rotate(15deg); }
+  70% { transform: rotate(-12deg); }
+}
+
+@keyframes bellyBreathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes brushSwipe {
+  0%, 100% { transform: translateX(-14px); }
+  50% { transform: translateX(14px); }
+}
+
+@keyframes waterFlow {
+  0% { stroke-dashoffset: 48; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes pulseRing {
+  0%, 100% { opacity: 0.4; transform: scale(0.94); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+/* Real photo kinetic motion synced with Buku Saku instructor */
+@keyframes realPhotoSway {
+  0%, 100% { transform: scale(1.03) translate(0, 0) rotate(0deg); }
+  25% { transform: scale(1.07) translate(5px, -3px) rotate(1.2deg); }
+  50% { transform: scale(1.04) translate(0, -5px) rotate(0deg); }
+  75% { transform: scale(1.07) translate(-5px, -2px) rotate(-1.2deg); }
+}
+
+@keyframes realPhotoBreathe {
+  0%, 100% { transform: scale(1.02); }
+  50% { transform: scale(1.1); }
+}
+
+/* Expressive Sign-Language Hand Motion Keyframes */
+@keyframes signWave {
+  0%, 100% { transform: rotate(-12deg) translateY(0); }
+  25% { transform: rotate(22deg) translateY(-6px); }
+  50% { transform: rotate(-18deg) translateY(0); }
+  75% { transform: rotate(20deg) translateY(-4px); }
+}
+
+@keyframes signEat {
+  0%, 100% { transform: translate(16px, 22px) rotate(12deg); }
+  45%, 60% { transform: translate(-18px, -22px) rotate(-18deg); }
+}
+
+@keyframes signBookL {
+  0%, 100% { transform: rotate(24deg) translateX(10px); }
+  45%, 65% { transform: rotate(-28deg) translateX(-10px); }
+}
+
+@keyframes signBookR {
+  0%, 100% { transform: rotate(-24deg) translateX(-10px); }
+  45%, 65% { transform: rotate(28deg) translateX(10px); }
+}
+
+@keyframes signRoofL {
+  0%, 100% { transform: translate(-10px, 18px) rotate(16deg); }
+  45%, 65% { transform: translate(8px, -16px) rotate(-12deg); }
+}
+
+@keyframes signRoofR {
+  0%, 100% { transform: translate(10px, 18px) rotate(-16deg); }
+  45%, 65% { transform: translate(-8px, -16px) rotate(12deg); }
+}
+
+@keyframes signApplauseL {
+  0%, 100% { transform: rotate(-20deg) translateY(0); }
+  50% { transform: rotate(24deg) translateY(-10px); }
+}
+
+@keyframes signApplauseR {
+  0%, 100% { transform: rotate(20deg) translateY(0); }
+  50% { transform: rotate(-24deg) translateY(-10px); }
+}
+
+@keyframes signShop {
+  0%, 100% { transform: translate(-10px, 8px) rotate(10deg); }
+  50% { transform: translate(20px, -10px) rotate(-16deg); }
+}
+
+@keyframes signSpeakHand {
+  0%, 100% { transform: translate(0, 6px) rotate(-8deg); }
+  35% { transform: translate(12px, -12px) rotate(12deg); }
+  70% { transform: translate(-8px, -6px) rotate(-4deg); }
+}
+
+@keyframes mouthTalk {
+  0%, 100% { transform: scaleY(0.35); }
+  30% { transform: scaleY(1.25); }
+  60% { transform: scaleY(0.55); }
+  85% { transform: scaleY(1.1); }
+}
+
+/* Buku Saku Step-Level Motion Classes */
+.anim-neck { transform-origin: 200px 112px; animation: neckTilt calc(3.6s * var(--anim-scale)) ease-in-out infinite; }
+.anim-step-neck { transform-origin: 100px 64px; animation: neckTilt calc(3.0s * var(--anim-scale)) ease-in-out infinite; }
+.anim-shoulder { animation: shoulderRoll calc(2.8s * var(--anim-scale)) ease-in-out infinite; }
+.anim-arm-l { transform-origin: 174px 136px; animation: armOpenLeft calc(3.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-arm-r { transform-origin: 226px 136px; animation: armOpenRight calc(3.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-knee-a { animation: kneeLiftA calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-knee-b { animation: kneeLiftB calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-punch { animation: punchRight calc(2.0s * var(--anim-scale)) ease-in-out infinite; }
+.anim-sidestep { animation: sideStep calc(2.6s * var(--anim-scale)) ease-in-out infinite; }
+.anim-wallpush { transform-origin: 145px 250px; animation: wallPush calc(3.0s * var(--anim-scale)) ease-in-out infinite; }
+.anim-sitstand { animation: sitStand calc(3.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-legext { transform-origin: 204px 182px; animation: legExtend calc(3.0s * var(--anim-scale)) ease-in-out infinite; }
+.anim-balance { animation: balanceLift calc(3.4s * var(--anim-scale)) ease-in-out infinite; }
+.anim-sidebend { transform-origin: 200px 186px; animation: sideBend calc(3.8s * var(--anim-scale)) ease-in-out infinite; }
+.anim-breathe { transform-origin: 208px 168px; animation: bellyBreathe calc(4.2s * var(--anim-scale)) ease-in-out infinite; }
+.anim-step-breathe { transform-origin: 100px 92px; animation: bellyBreathe calc(3.4s * var(--anim-scale)) ease-in-out infinite; }
+.anim-float { animation: gentleFloat calc(2.4s * var(--anim-scale)) ease-in-out infinite; }
+.anim-brush { animation: brushSwipe calc(1.6s * var(--anim-scale)) ease-in-out infinite; }
+.anim-water { stroke-dasharray: 10 10; animation: waterFlow calc(1.2s * var(--anim-scale)) linear infinite; }
+.anim-pulse-soft { transform-origin: center; animation: pulseRing calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+
+.anim-real-sway { animation: realPhotoSway calc(4.5s * var(--anim-scale)) ease-in-out infinite; }
+.anim-real-breathe { animation: realPhotoBreathe calc(3.8s * var(--anim-scale)) ease-in-out infinite; }
+
+/* Hand-Sign Classes */
+.sign-wave { transform-origin: 200px 175px; animation: signWave calc(1.4s * var(--anim-scale)) ease-in-out infinite; }
+.sign-eat { transform-origin: 225px 155px; animation: signEat calc(1.8s * var(--anim-scale)) ease-in-out infinite; }
+.sign-book-l { transform-origin: 170px 150px; animation: signBookL calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.sign-book-r { transform-origin: 230px 150px; animation: signBookR calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.sign-roof-l { transform-origin: 145px 150px; animation: signRoofL calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.sign-roof-r { transform-origin: 255px 150px; animation: signRoofR calc(2.2s * var(--anim-scale)) ease-in-out infinite; }
+.sign-applause-l { transform-origin: 135px 165px; animation: signApplauseL calc(0.75s * var(--anim-scale)) ease-in-out infinite; }
+.sign-applause-r { transform-origin: 265px 165px; animation: signApplauseR calc(0.75s * var(--anim-scale)) ease-in-out infinite; }
+.sign-shop { transform-origin: 200px 175px; animation: signShop calc(1.9s * var(--anim-scale)) ease-in-out infinite; }
+.sign-speak-hand { transform-origin: 200px 170px; animation: signSpeakHand calc(1.6s * var(--anim-scale)) ease-in-out infinite; }
+.anim-mouth-talk { transform-origin: 200px 66px; animation: mouthTalk calc(0.45s * var(--anim-scale)) ease-in-out infinite; }

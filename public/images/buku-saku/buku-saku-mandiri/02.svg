@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Membedakan sabun dan sampo">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="150" y="450" width="500" height="26" rx="13" fill="#14294D"/>
+  <rect x="230" y="210" width="130" height="240" rx="28" fill="#FFFFFF" stroke="#14294D" stroke-width="6"/>
+  <rect x="272" y="165" width="46" height="45" rx="8" fill="#14294D"/>
+  <rect x="224" y="285" width="142" height="22" rx="11" fill="#F97316" stroke="#14294D" stroke-width="5"/>
+  <rect x="440" y="170" width="115" height="280" rx="46" fill="#E0F2FE" stroke="#14294D" stroke-width="6"/>
+  <path d="M498 170 V135 H540" stroke="#14294D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="498" cy="290" r="28" fill="#FFFFFF" stroke="#14294D" stroke-width="5"/>
+</svg>

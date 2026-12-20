@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Ilustrasi pernapasan perut dan pendinginan akhir">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <!-- Soft floor shadow -->
+  <ellipse cx="400" cy="520" rx="220" ry="22" fill="#E2E8F0"/>
+  <!-- Wooden chair -->
+  <rect x="255" y="190" width="30" height="320" rx="12" fill="#D9A773" stroke="#14294D" stroke-width="5"/>
+  <rect x="255" y="370" width="210" height="28" rx="10" fill="#D9A773" stroke="#14294D" stroke-width="5"/>
+  <rect x="430" y="396" width="24" height="116" rx="8" fill="#C68E57" stroke="#14294D" stroke-width="5"/>
+  <rect x="275" y="455" width="160" height="16" rx="6" fill="#C68E57" stroke="#14294D" stroke-width="4"/>
+
+  <!-- Person seated calmly leaning back -->
+  <!-- Legs in navy athletic pants -->
+  <path d="M355 370 C425 368 485 372 515 415 C532 440 538 475 542 505 L495 508 C490 475 480 442 465 425 L348 422 Z" fill="#14294D" stroke="#14294D" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Shoes -->
+  <path d="M492 504 L575 504 C586 504 592 514 588 522 L492 522 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M510 510 L565 510" stroke="#F97316" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Torso (calm light shirt with warm orange trim) -->
+  <path d="M312 225 C345 215 405 222 422 265 C436 300 434 348 418 372 L322 372 C304 340 298 270 312 225 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M318 228 C342 246 378 248 400 232" stroke="#F97316" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Head & peaceful expression -->
+  <circle cx="362" cy="158" r="46" fill="#E8B896" stroke="#14294D" stroke-width="5"/>
+  <!-- Hair -->
+  <path d="M318 148 C320 112 355 98 390 112 C406 119 412 136 408 152 C394 136 368 130 342 136 C330 139 322 144 318 148 Z" fill="#14294D"/>
+  <!-- Relaxed closed eyes & gentle smile -->
+  <path d="M372 154 C377 159 384 159 389 154" stroke="#14294D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M374 176 C380 182 390 182 395 176" stroke="#14294D" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Back arm placing hand gently on chest -->
+  <path d="M342 248 C370 258 398 265 415 278" stroke="#14294D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M342 248 C370 258 398 265 415 278" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="422" cy="280" rx="16" ry="11" fill="#E8B896" stroke="#14294D" stroke-width="4"/>
+
+  <!-- Front arm placing hand gently on belly -->
+  <path d="M324 252 C320 298 345 332 396 334" stroke="#14294D" stroke-width="20" stroke-linecap="round"/>
+  <path d="M324 252 C320 298 345 332 396 334" stroke="#F97316" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="408" cy="334" rx="18" ry="12" fill="#E8B896" stroke="#14294D" stroke-width="4"/>
+
+  <!-- Calm warm-orange breathing wave arrows (inhale & exhale) -->
+  <!-- Nose breath waves -->
+  <path d="M438 152 C464 140 492 140 518 152" stroke="#F97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M506 142 L521 153 L504 160" stroke="#F97316" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M446 176 C474 166 502 166 530 176" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+
+  <!-- Belly gentle rise/fall curved arrows -->
+  <path d="M452 308 C472 322 472 346 452 360" stroke="#F97316" stroke-width="5" stroke-linecap="round"/>
+  <path d="M460 306 L448 307 L454 318" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M460 362 L448 361 L454 350" stroke="#F97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Soft outer calm wave -->
+  <path d="M484 294 C508 318 508 350 484 374" stroke="#F97316" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+</svg>

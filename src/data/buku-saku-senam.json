@@ -1,0 +1,444 @@
+[
+    {
+        "id": "s01",
+        "number": 1,
+        "animKey": "s01",
+        "posisi": "Duduk \/ Berdiri",
+        "hitungan": "Tahan 8 detik × 2 per sisi",
+        "fokus": "Leher & Bahu",
+        "alt": {
+            "id": "Ilustrasi seseorang duduk tegak di kursi sambil memiringkan kepala perlahan ke samping kanan untuk meregangkan leher.",
+            "en": "Illustration of a person sitting upright on a chair gently tilting their head to the side to stretch the neck.",
+            "zh": "端坐在椅子上轻轻向一侧倾斜头部拉伸颈部的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Peregangan Leher Perlahan",
+                "ringkasan": "Miringkan kepala perlahan ke kanan, ke kiri, lalu tundukkan dagu ke dada tanpa mengangkat bahu.",
+                "petunjuk": "Tahan 8 hitungan tiap sisi sambil bernapas teratur."
+            },
+            "en": {
+                "judul": "Gentle Neck Stretch",
+                "ringkasan": "Slowly tilt your head to the right, to the left, then lower your chin toward your chest without raising your shoulders.",
+                "petunjuk": "Hold for 8 counts on each side while breathing steadily."
+            },
+            "zh": {
+                "judul": "轻柔颈部拉伸 (Qīngróu jǐngbù lāshēn)",
+                "ringkasan": "缓慢将头向右、向左倾斜，再轻低头靠近胸口，不要耸肩。",
+                "petunjuk": "每侧保持8拍，保持平稳呼吸。"
+            }
+        },
+        "steps_id": [
+            "Tegakkan punggung, lemaskan kedua bahu ke bawah, dan letakkan kedua telapak tangan di atas paha atau di sisi pinggul.",
+            "Miringkan kepala perlahan ke arah kanan hingga telinga kanan mendekati bahu kanan, tanpa mengangkat bahu.",
+            "Tahan posisi ini selama delapan hitungan perlahan sambil bernapas teratur melalui hidung.",
+            "Kembalikan kepala tegak ke tengah, lalu miringkan ke arah kiri selama delapan hitungan.",
+            "Kembali ke tengah, kemudian tundukkan dagu perlahan ke arah dada selama delapan hitungan untuk melonggarkan leher belakang."
+        ]
+    },
+    {
+        "id": "s02",
+        "number": 2,
+        "animKey": "s02",
+        "posisi": "Duduk \/ Berdiri",
+        "hitungan": "8× angkat & 8× putar",
+        "fokus": "Bahu & Dada",
+        "alt": {
+            "id": "Ilustrasi seseorang berdiri tegak mengangkat dan memutar kedua bahu ke belakang membentuk lingkaran.",
+            "en": "Illustration of a person standing upright shrugging and rolling both shoulders backward in circles.",
+            "zh": "站直耸肩并向后画圈转动双肩的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Angkat dan Putar Bahu",
+                "ringkasan": "Angkat kedua bahu mendekati telinga, tahan 2 detik, turunkan rileks, lalu putar bahu ke belakang.",
+                "petunjuk": "Lakukan 8 kali angkat bahu dan 8 kali putaran ke belakang."
+            },
+            "en": {
+                "judul": "Shoulder Shrug and Roll",
+                "ringkasan": "Lift both shoulders toward your ears, hold 2 seconds, drop them relaxed, then roll shoulders backward.",
+                "petunjuk": "Do 8 shoulder shrugs and 8 backward shoulder rolls."
+            },
+            "zh": {
+                "judul": "耸肩与绕肩 (Sǒngjiān yǔ ràojiān)",
+                "ringkasan": "双肩向上靠近耳朵保持2秒，放松放下，再向后画大圈转动双肩。",
+                "petunjuk": "耸肩8次，向后绕肩8次。"
+            }
+        },
+        "steps_id": [
+            "Biarkan kedua lengan menggantung rileks lurus di sisi kanan dan kiri tubuh.",
+            "Tarik napas sambil mengangkat kedua bahu tinggi mendekati bagian bawah telinga.",
+            "Tahan selama dua detik, lalu hembuskan napas sambil menjatuhkan kedua bahu kembali ke bawah secara rileks. Ulangi delapan kali.",
+            "Lanjutkan dengan memutar kedua bahu perlahan ke arah belakang membentuk lingkaran besar sebanyak delapan kali untuk membuka dada."
+        ]
+    },
+    {
+        "id": "s03",
+        "number": 3,
+        "animKey": "s03",
+        "posisi": "Duduk \/ Berdiri",
+        "hitungan": "6× pengulangan perlahan",
+        "fokus": "Dada & Punggung Atas",
+        "alt": {
+            "id": "Ilustrasi dua posisi: merentangkan kedua lengan membentuk huruf T, lalu menyilangkan lengan memeluk bahu sendiri.",
+            "en": "Two-pose illustration: arms stretched wide in a T-shape, then crossed over the chest in a self-hug.",
+            "zh": "双姿势插图：双臂平举成T字形展开胸部，随后交叉抱住双肩。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Rentangan Dada Huruf T & Peluk Bahu",
+                "ringkasan": "Buka kedua lengan lurus ke samping membentuk huruf T, lalu silangkan di depan dada seperti memeluk diri sendiri.",
+                "petunjuk": "Tahan pelukan 3 detik, ulangi 6 kali perlahan."
+            },
+            "en": {
+                "judul": "T-Shape Chest Stretch & Self-Hug",
+                "ringkasan": "Open both arms straight out to the sides like a letter T, then cross them over your chest to hug your shoulders.",
+                "petunjuk": "Hold the hug for 3 seconds, repeat 6 times slowly."
+            },
+            "zh": {
+                "judul": "T字扩胸与抱肩 (T-zì kuòxiōng yǔ bàojiān)",
+                "ringkasan": "双臂向两侧平举成T字打开胸口，再交叉抱住双肩拉伸上背。",
+                "petunjuk": "抱肩保持3秒，缓慢重复6次。"
+            }
+        },
+        "steps_id": [
+            "Angkat kedua lengan lurus ke samping kanan dan kiri setinggi bahu dengan telapak tangan menghadap ke depan, sehingga tubuh membentuk huruf T (AFB).",
+            "Tarik napas dalam sambil mendorong kedua lengan sedikit ke belakang hingga dada terasa terbuka lebar.",
+            "Hembuskan napas sambil menyilangkan kedua lengan ke depan dada, lalu pegang bahu kanan dengan tangan kiri dan bahu kiri dengan tangan kanan seperti memeluk diri sendiri.",
+            "Tahan tiga detik untuk meregangkan punggung atas, lalu kembali buka lengan membentuk huruf T. Ulangi enam kali."
+        ]
+    },
+    {
+        "id": "s04",
+        "number": 4,
+        "animKey": "s04",
+        "posisi": "Berdiri di belakang kursi \/ Duduk",
+        "hitungan": "2 menit \/ 4×16 langkah",
+        "fokus": "Kardio Ringan & Kaki",
+        "alt": {
+            "id": "Ilustrasi seseorang berdiri di belakang sandaran kursi sambil mengangkat lutut bergantian seperti berjalan di tempat.",
+            "en": "Illustration of a person standing behind a chair backrest, lifting knees alternately to march in place.",
+            "zh": "站在椅背后面，双手轻扶椅背，交替抬膝原地踏步的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Jalan di Tempat Berirama",
+                "ringkasan": "Berdiri di belakang sandaran kursi, angkat lutut kanan dan kiri bergantian dengan tempo mantap.",
+                "petunjuk": "Bisa dilakukan sambil duduk tegak di kursi jika lebih nyaman."
+            },
+            "en": {
+                "judul": "Rhythmic Marching in Place",
+                "ringkasan": "Stand behind a sturdy chair backrest and lift your right and left knees alternately at a steady pace.",
+                "petunjuk": "Can also be done seated upright on a chair if preferred."
+            },
+            "zh": {
+                "judul": "节奏原地踏步 (Jiézòu yuándì tàbù)",
+                "ringkasan": "站在稳固椅背后面，以稳定节奏交替抬起左右膝盖原地踏步。",
+                "petunjuk": "也可以端坐在椅子上交替抬膝。"
+            }
+        },
+        "steps_id": [
+            "Berdiri tegak menghadap punggung kursi kokoh. Letakkan ujung jari kedua tangan dengan ringan di atas sandaran kursi jika membutuhkan patokan keseimbangan.",
+            "Angkat lutut kanan setinggi yang terasa nyaman, lalu turunkan kembali telapak kaki kanan menapak penuh ke lantai.",
+            "Segera angkat lutut kiri dan turunkan kembali seperti berjalan di tempat dengan tempo mantap.",
+            "Jika sudah stabil tanpa pegangan, ayunkan kedua lengan menekuk di sisi tubuh secara berlawanan dengan kaki.",
+            "Opsi duduk: duduk tegak di kursi tanpa menyandar penuh, lalu angkat lutut kanan dan kiri bergantian sambil mengayunkan lengan."
+        ]
+    },
+    {
+        "id": "s05",
+        "number": 5,
+        "animKey": "s05",
+        "posisi": "Duduk \/ Berdiri",
+        "hitungan": "2 set × 16 pukulan",
+        "fokus": "Lengan & Kardio",
+        "alt": {
+            "id": "Ilustrasi seseorang meluruskan satu kepalan tangan ke depan sejajar bahu secara bergantian seperti tinju udara.",
+            "en": "Illustration of a person punching one fist straight forward at shoulder height alternately in air punches.",
+            "zh": "双手握拳于胸前，交替向前平直出拳做空气拳击的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Tinju Udara ke Depan",
+                "ringkasan": "Kepalkan tangan di depan dada, luruskan tangan kanan lalu kiri ke depan sejajar bahu secara bergantian.",
+                "petunjuk": "Jangan mengunci siku terlalu keras; hembuskan napas saat memukul."
+            },
+            "en": {
+                "judul": "Forward Air Punches",
+                "ringkasan": "Hold fists in front of your chest and punch your right and left arms straight forward at shoulder height alternately.",
+                "petunjuk": "Avoid locking your elbows; exhale with each punch."
+            },
+            "zh": {
+                "judul": "向前空气出拳 (Xiàngqián kōngqì chūquán)",
+                "ringkasan": "双手握拳放在胸前，左右手交替向前平直出拳至肩高。",
+                "petunjuk": "不要锁死手肘，每次出拳时呼气。"
+            }
+        },
+        "steps_id": [
+            "Kepalkan kedua tangan dengan ibu jari berada di luar kepalan, lalu dekatkan kedua kepalan di depan dada setinggi dagu.",
+            "Hembuskan napas sambil meluruskan tangan kanan ke arah depan sejajar bahu tanpa mengunci sendi siku terlalu keras.",
+            "Tarik kembali tangan kanan ke depan dada, lalu segera luruskan tangan kiri ke depan.",
+            "Lakukan secara bergantian kanan dan kiri dengan irama bertenaga namun terkontrol sebanyak enam belas hitungan.",
+            "Istirahat sepuluh detik sambil menggoyangkan jari, lalu ulangi satu set lagi."
+        ]
+    },
+    {
+        "id": "s06",
+        "number": 6,
+        "animKey": "s06",
+        "posisi": "Berdiri di ruang aman",
+        "hitungan": "2 set × 12 langkah",
+        "fokus": "Kaki & Koordinasi",
+        "alt": {
+            "id": "Ilustrasi seseorang berdiri dengan tangan di pinggang melangkahkan satu kaki ke samping lalu merapatkan kaki lainnya.",
+            "en": "Illustration of a person standing with hands on hips, stepping one foot to the side and tapping the other foot beside it.",
+            "zh": "双手叉腰站立，向一侧迈步并让另一只脚轻触靠拢的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Langkah Samping Sentuh Kaki",
+                "ringkasan": "Langkahkan kaki kanan ke samping, rapatkan kaki kiri menyentuh ringan, lalu balik ke sisi kiri secara bergantian.",
+                "petunjuk": "Jaga lebar langkah tetap sama agar tetap di tengah."
+            },
+            "en": {
+                "judul": "Side Step and Foot Tap",
+                "ringkasan": "Step your right foot to the side, tap your left foot lightly beside it, then step back to the left alternately.",
+                "petunjuk": "Keep step width consistent so you stay centered."
+            },
+            "zh": {
+                "judul": "侧步并脚轻触 (Cèbù bìngjiǎo qīngchù)",
+                "ringkasan": "右脚向右侧迈一步，左脚轻触靠拢，再向左侧交替重复。",
+                "petunjuk": "保持步幅一致，身体留在中心位置。"
+            }
+        },
+        "steps_id": [
+            "Berdiri tegak dengan kedua kaki berdekatan dan tangan diletakkan di pinggang atau di depan dada.",
+            "Langkahkan kaki kanan satu langkah sedang ke arah kanan.",
+            "Geser kaki kiri mendekat hingga ujung sepatu atau sisi kaki kiri menyentuh ringan kaki kanan, lalu langsung langkahkan kaki kiri kembali ke arah kiri (AFB).",
+            "Tutup langkah dengan menggeser kaki kanan kembali menyentuh kaki kiri di titik awal.",
+            "Ulangi gerak satu langkah kanan dan satu langkah kiri secara bergantian agar posisi tubuh tidak bergeser jauh dari titik semula."
+        ]
+    },
+    {
+        "id": "s07",
+        "number": 7,
+        "animKey": "s07",
+        "posisi": "Berdiri menghadap dinding",
+        "hitungan": "2 set × 8–10 pengulangan",
+        "fokus": "Lengan, Bahu & Dada",
+        "alt": {
+            "id": "Ilustrasi tampak samping seseorang berdiri menghadap dinding dengan kedua telapak tangan menempel dinding melakukan push-up dinding.",
+            "en": "Side-view illustration of a person standing facing a wall with both palms flat on the wall performing a wall push-up.",
+            "zh": "侧面插图：面向墙壁站立，双手平贴墙面做靠墙俯卧撑。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Push-Up Dinding",
+                "ringkasan": "Tempelkan kedua telapak tangan sejajar bahu di dinding, tekuk siku mendekatkan dada, lalu dorong kembali lurus.",
+                "petunjuk": "Jaga tubuh lurus seperti papan dari kepala hingga tumit."
+            },
+            "en": {
+                "judul": "Wall Push-Up",
+                "ringkasan": "Place both palms flat on the wall at shoulder height, bend your elbows to bring your chest closer, then push back straight.",
+                "petunjuk": "Keep your body straight like a plank from head to heels."
+            },
+            "zh": {
+                "judul": "靠墙俯卧撑 (Kàoqiáng fǔwòchēng)",
+                "ringkasan": "双手与肩同高平贴墙面，屈肘让胸口靠近墙壁，再推回伸直。",
+                "petunjuk": "从头到脚跟保持身体呈一条直线。"
+            }
+        },
+        "steps_id": [
+            "Berdiri menghadap dinding dengan jarak sekitar satu panjang lengan dari dinding.",
+            "Julurkan kedua lengan lurus ke depan dan tempelkan kedua telapak tangan rata pada dinding, sejajar dengan tinggi bahu dan sedikit lebih lebar dari bahu.",
+            "Mundurkan kedua kaki setengah langkah kecil sehingga tubuh sedikit condong ke depan namun tumit tetap stabil menapak lantai.",
+            "Tarik napas sambil menekuk kedua siku perlahan, dekatkan dada ke arah dinding hingga terasa lengan menahan beban tubuh.",
+            "Hembuskan napas sambil mendorong dinding hingga kedua lengan kembali lurus ke posisi awal. Ulangi delapan hingga sepuluh kali."
+        ]
+    },
+    {
+        "id": "s08",
+        "number": 8,
+        "animKey": "s08",
+        "posisi": "Kursi kokoh rapat dinding",
+        "hitungan": "2 set × 8 pengulangan",
+        "fokus": "Paha & Kekuatan Kaki",
+        "alt": {
+            "id": "Ilustrasi dua langkah: duduk di kursi kokoh dengan tangan disilangkan di dada, lalu berdiri tegak penuh.",
+            "en": "Two-step illustration: sitting on a sturdy chair with arms crossed over chest, then rising to a full standing posture.",
+            "zh": "两步插图：坐在稳固椅子上双手交叉于胸前，然后平稳站直。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Duduk ke Berdiri Mandiri",
+                "ringkasan": "Duduk di kursi kokoh, silangkan tangan di dada, dorong lantai dengan tumit hingga berdiri tegak, lalu duduk perlahan.",
+                "petunjuk": "Turunkan pinggul perlahan, jangan menjatuhkan diri ke kursi."
+            },
+            "en": {
+                "judul": "Sit-to-Stand from Chair",
+                "ringkasan": "Sit on a sturdy chair with arms crossed, press through your heels to stand fully upright, then sit back down gently.",
+                "petunjuk": "Lower your hips slowly without dropping onto the seat."
+            },
+            "zh": {
+                "judul": "坐姿起身训练 (Zuòzī qǐshēn xùnliàn)",
+                "ringkasan": "坐在稳固椅子上，双臂交叉，双脚跟发力站直，再缓慢坐回。",
+                "petunjuk": "缓慢控制臀部落座，不要猛然坐下。"
+            }
+        },
+        "steps_id": [
+            "Duduk di bagian tengah agak ke depan kursi dengan kedua telapak kaki menapak rata di lantai selebar pinggul.",
+            "Rapatkan punggung betis agar tetap merasakan tepi depan kursi sebagai patokan posisi duduk.",
+            "Silangkan kedua lengan di depan dada atau julurkan lurus ke depan untuk membantu keseimbangan.",
+            "Condongkan badan sedikit ke depan, hembuskan napas, lalu dorong lantai kuat-kuat dengan kedua tumit hingga berdiri tegak penuh.",
+            "Tarik napas sambil menekuk lutut dan mendorong pinggul ke belakang perlahan hingga bokong kembali menyentuh dudukan kursi dengan lembut, tidak menjatuhkan diri."
+        ]
+    },
+    {
+        "id": "s09",
+        "number": 9,
+        "animKey": "s09",
+        "posisi": "Duduk tegak di kursi",
+        "hitungan": "8× kaki kanan, 8× kiri",
+        "fokus": "Paha Depan & Lutut",
+        "alt": {
+            "id": "Ilustrasi tampak samping seseorang duduk tegak di kursi memegang sisi dudukan sambil meluruskan satu kaki ke depan.",
+            "en": "Side-view illustration of a person sitting upright holding the chair seat while extending one leg straight forward.",
+            "zh": "侧面插图：端坐椅子双手扶稳椅边，向前伸直一条腿。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Luruskan Kaki Duduk di Kursi",
+                "ringkasan": "Duduk tegak sambil memegang sisi kursi, angkat dan luruskan satu kaki ke depan, tahan 2 detik, lalu turunkan perlahan.",
+                "petunjuk": "Selesaikan 8 kali kaki kanan, lalu ganti 8 kali kaki kiri."
+            },
+            "en": {
+                "judul": "Seated Leg Extension",
+                "ringkasan": "Sit upright holding the chair sides, lift and straighten one leg forward, hold 2 seconds, then lower slowly.",
+                "petunjuk": "Complete 8 reps on the right leg, then switch to 8 reps on the left."
+            },
+            "zh": {
+                "judul": "坐姿伸腿 (Zuòzī shēntuǐ)",
+                "ringkasan": "端坐扶稳椅边，抬起并向前伸直一条腿保持2秒，再缓慢放下。",
+                "petunjuk": "右腿完成8次后，换左腿做8次。"
+            }
+        },
+        "steps_id": [
+            "Duduk tegak dengan punggung menempel nyaman pada sandaran kursi dan kedua kaki menapak lantai.",
+            "Pegang tepi samping dudukan kursi dengan kedua tangan agar panggul tetap stabil.",
+            "Hembuskan napas sambil mengangkat dan meluruskan kaki kanan ke depan hingga lutut lurus dan telapak kaki terangkat dari lantai.",
+            "Tahan selama dua detik sambil merasakan otot paha depan mengencang.",
+            "Tarik napas sambil menurunkan kembali telapak kaki kanan perlahan hingga menyentuh lantai. Selesaikan delapan kali, lalu ganti dengan kaki kiri."
+        ]
+    },
+    {
+        "id": "s10",
+        "number": 10,
+        "animKey": "s10",
+        "posisi": "Berdiri di belakang kursi",
+        "hitungan": "Tahan 10 detik × 2 per kaki",
+        "fokus": "Keseimbangan & Stabilitas",
+        "alt": {
+            "id": "Ilustrasi seseorang berdiri di belakang kursi sambil memegang sandaran dan mengangkat satu kaki dari lantai untuk melatih keseimbangan.",
+            "en": "Illustration of a person standing behind a chair holding the backrest while lifting one foot off the floor for balance.",
+            "zh": "站在椅背后面双手扶稳，单腿站立并抬起另一只脚练习平衡的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Keseimbangan Satu Kaki",
+                "ringkasan": "Pegang sandaran kursi dengan kedua tangan, tumpukan berat pada satu kaki, dan angkat kaki lainnya beberapa sentimeter.",
+                "petunjuk": "Tahan 10 detik sambil menjaga tubuh tetap tegak."
+            },
+            "en": {
+                "judul": "Single-Leg Balance with Chair",
+                "ringkasan": "Hold the chair backrest steadily with both hands, shift weight onto one leg, and lift the other foot slightly off the floor.",
+                "petunjuk": "Hold for 10 seconds while keeping your posture upright."
+            },
+            "zh": {
+                "judul": "扶椅单腿平衡 (Fúyǐ dāntuǐ pínghéng)",
+                "ringkasan": "双手稳扶椅背，将重心移至一只脚，另一只脚离地抬高数厘米。",
+                "petunjuk": "保持身体挺直，坚持10秒后换腿。"
+            }
+        },
+        "steps_id": [
+            "Berdiri tegak menghadap belakang kursi dan pegang bagian atas sandaran kursi dengan kedua tangan secara mantap.",
+            "Pindahkan berat badan perlahan ke kaki kiri hingga kaki kiri terasa menopang penuh.",
+            "Tekuk lutut kanan dan angkat kaki kanan beberapa sentimeter dari lantai.",
+            "Tahan posisi selama sepuluh hitungan sambil menjaga tubuh tetap tegak. Jika sudah sangat mantap, coba ringankan pegangan menjadi hanya ujung jari.",
+            "Turunkan kaki kanan perlahan ke lantai, lalu ulangi dengan bertumpu pada kaki kanan dan mengangkat kaki kiri."
+        ]
+    },
+    {
+        "id": "s11",
+        "number": 11,
+        "animKey": "s11",
+        "posisi": "Duduk tegak di kursi",
+        "hitungan": "Tahan 8 detik setiap arah",
+        "fokus": "Pinggang & Punggung",
+        "alt": {
+            "id": "Ilustrasi seseorang duduk di kursi mengangkat satu lengan ke atas sambil memiringkan tubuh ke samping untuk meregangkan pinggang.",
+            "en": "Illustration of a person sitting on a chair reaching one arm overhead and leaning gently to the side to stretch the waist.",
+            "zh": "端坐椅子单臂高举过头并向一侧轻柔倾斜拉伸腰部的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Peregangan Samping & Putar Pinggang",
+                "ringkasan": "Angkat satu lengan melewati telinga dan miringkan tubuh ke samping, lalu lanjutkan putaran bahu lembut ke kanan dan kiri.",
+                "petunjuk": "Tahan 8 detik setiap arah tanpa memaksa."
+            },
+            "en": {
+                "judul": "Seated Side Stretch & Torso Twist",
+                "ringkasan": "Reach one arm overhead and lean gently to the side, then perform a gentle seated shoulder twist to each side.",
+                "petunjuk": "Hold 8 seconds in each direction without forcing."
+            },
+            "zh": {
+                "judul": "坐姿侧拉与转腰 (Zuòzī cèlā yǔ zhuǎnyāo)",
+                "ringkasan": "单臂举过头顶向对侧轻弯拉伸腰侧，再向左右轻柔转动上身。",
+                "petunjuk": "每个方向保持8秒，动作轻柔不勉强。"
+            }
+        },
+        "steps_id": [
+            "Letakkan tangan kanan memegang tepi dudukan kursi, lalu angkat lengan kiri lurus ke atas melewati samping telinga.",
+            "Hembuskan napas sambil memiringkan tubuh bagian atas perlahan ke arah kanan hingga pinggang sisi kiri terasa tertarik lembut. Tahan delapan detik lalu kembali tegak.",
+            "Ganti sisi: pegang kursi dengan tangan kiri, angkat lengan kanan, dan miringkan tubuh perlahan ke kiri selama delapan detik.",
+            "Kembali ke tengah, letakkan tangan kiri di atas lutut kanan dan tangan kanan memegang sandaran kursi belakang, lalu putar bahu dan dada perlahan ke kanan selama delapan detik.",
+            "Kembalikan tubuh ke depan dan ulangi putaran lembut ke arah kiri."
+        ]
+    },
+    {
+        "id": "s12",
+        "number": 12,
+        "animKey": "s12",
+        "posisi": "Duduk bersandar \/ Berbaring",
+        "hitungan": "6 siklus napas dalam",
+        "fokus": "Pernapasan & Pendinginan",
+        "alt": {
+            "id": "Ilustrasi seseorang duduk rileks dengan satu tangan di dada dan satu tangan di perut sambil menarik napas dalam dengan tenang.",
+            "en": "Illustration of a person sitting relaxed with one hand on the chest and one on the belly practicing calm belly breathing.",
+            "zh": "放松靠坐，一手放胸口、一手放腹部进行深沉腹式呼吸的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Pernapasan Perut & Pendinginan",
+                "ringkasan": "Letakkan satu tangan di dada dan satu di perut. Tarik napas 4 hitungan, tahan 2 hitungan, hembuskan 6 hitungan.",
+                "petunjuk": "Ulangi 6 siklus penuh hingga tubuh terasa tenang."
+            },
+            "en": {
+                "judul": "Belly Breathing & Cool-Down",
+                "ringkasan": "Place one hand on your chest and one on your belly. Inhale for 4 counts, hold for 2, exhale slowly for 6.",
+                "petunjuk": "Repeat 6 full cycles until your body feels calm."
+            },
+            "zh": {
+                "judul": "腹式呼吸与放松 (Fùshì hūxī yǔ fàngsōng)",
+                "ringkasan": "一手放胸口一手放腹部，鼻吸4拍、屏息2拍、口缓呼6拍。",
+                "petunjuk": "重复6个完整呼吸循环，让身体平静放松。"
+            }
+        },
+        "steps_id": [
+            "Letakkan satu telapak tangan di atas dada dan telapak tangan lainnya di atas perut sekitar pusar.",
+            "Tarik napas pelan dan dalam melalui hidung selama empat hitungan. Rasakan tangan di atas perut perlahan terangkat naik sementara tangan di dada hampir tidak bergerak.",
+            "Tahan napas sejenak selama dua hitungan tanpa menegangkan bahu.",
+            "Hembuskan napas panjang dan halus melalui mulut selama enam hitungan hingga tangan di atas perut terasa turun kembali.",
+            "Ulangi enam siklus penuh, lalu tutup latihan dengan meregangkan kedua lengan ke atas dan mengibaskan pergelangan tangan serta kaki secara ringan."
+        ]
+    }
+]

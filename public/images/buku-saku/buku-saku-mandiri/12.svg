@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Mengenali uang kertas Rupiah">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="180" y="165" width="380" height="175" rx="22" fill="#BAE6FD" stroke="#14294D" stroke-width="6" transform="rotate(-5 370 252)"/>
+  <rect x="210" y="225" width="395" height="185" rx="22" fill="#FED7AA" stroke="#14294D" stroke-width="6"/>
+  <circle cx="407" cy="317" r="46" fill="#FFFFFF" stroke="#14294D" stroke-width="5"/>
+  <rect x="245" y="260" width="80" height="24" rx="12" fill="#14294D"/>
+  <rect x="490" y="350" width="80" height="24" rx="12" fill="#F97316"/>
+</svg>

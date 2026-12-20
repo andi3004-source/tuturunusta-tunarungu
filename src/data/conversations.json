@@ -1,0 +1,4156 @@
+{
+    "scenarios": [
+        {
+            "key": "perkenalan",
+            "emoji": "🤝",
+            "color": "#F97316",
+            "label": {
+                "id": "Perkenalan",
+                "en": "Greetings",
+                "zh": "打招呼"
+            }
+        },
+        {
+            "key": "restoran",
+            "emoji": "🍜",
+            "color": "#0EA5E9",
+            "label": {
+                "id": "Makan & Minum",
+                "en": "Food & Drink",
+                "zh": "饮食点餐"
+            }
+        },
+        {
+            "key": "sekolah",
+            "emoji": "🎒",
+            "color": "#10B981",
+            "label": {
+                "id": "Di Sekolah",
+                "en": "At School",
+                "zh": "在学校"
+            }
+        },
+        {
+            "key": "rumah",
+            "emoji": "🏠",
+            "color": "#8B5CF6",
+            "label": {
+                "id": "Di Rumah",
+                "en": "At Home",
+                "zh": "在家里"
+            }
+        },
+        {
+            "key": "belanja",
+            "emoji": "🛍️",
+            "color": "#EC4899",
+            "label": {
+                "id": "Belanja & Jalan",
+                "en": "Shopping & Out",
+                "zh": "购物出行"
+            }
+        }
+    ],
+    "conversations": [
+        {
+            "id": "conv-01",
+            "number": 1,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Sapa Teman Baru",
+                "en": "Meet a New Friend",
+                "zh": "认识新朋友"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Siapa namamu?",
+                        "en": "Hello! What is your name?",
+                        "zh": "你好！你叫什么名字？",
+                        "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Halo, nama saya Budi!",
+                            "en": "Hello, my name is Budi!",
+                            "zh": "你好，我叫布迪！",
+                            "pinyin": "Nǐ hǎo, wǒ jiào Bùdí!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau tidur.",
+                            "en": "I want to sleep.",
+                            "zh": "我想睡觉。",
+                            "pinyin": "Wǒ xiǎng shuìjiào.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Senang bertemu denganmu! Kamu suka warna apa?",
+                        "en": "Nice to meet you! What color do you like?",
+                        "zh": "很高兴认识你！你喜欢什么颜色？",
+                        "pinyin": "Hěn gāoxìng rènshi nǐ! Nǐ xǐhuan shénme yánsè?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sekarang hari hujan.",
+                            "en": "It is raining today.",
+                            "zh": "今天下雨了。",
+                            "pinyin": "Jīntiān xiàyǔ le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Saya suka warna biru!",
+                            "en": "I like the color blue!",
+                            "zh": "我喜欢蓝色！",
+                            "pinyin": "Wǒ xǐhuan lánsè!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-02",
+            "number": 2,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Menanyakan Kabar",
+                "en": "Asking How You Are",
+                "zh": "问候近况"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Hai teman! Apa kabarmu hari ini?",
+                        "en": "Hi friend! How are you today?",
+                        "zh": "嗨朋友！你今天好吗？",
+                        "pinyin": "Hāi péngyou! Nǐ jīntiān hǎo ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Kabar saya sangat baik, terima kasih!",
+                            "en": "I am very good, thank you!",
+                            "zh": "我很好，谢谢！",
+                            "pinyin": "Wǒ hěn hǎo, xièxie!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Sepatu saya baru.",
+                            "en": "My shoes are new.",
+                            "zh": "我的鞋是新的。",
+                            "pinyin": "Wǒ de xié shì xīn de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Bagus sekali! Kamu sudah sarapan?",
+                        "en": "Awesome! Have you had breakfast?",
+                        "zh": "太棒了！你吃早饭了吗？",
+                        "pinyin": "Tài bàng le! Nǐ chī zǎofàn le ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Bukunya ada di tas.",
+                            "en": "The book is in the bag.",
+                            "zh": "书在书包里。",
+                            "pinyin": "Shū zài shūbāo lǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sudah, saya makan roti dan susu.",
+                            "en": "Yes, I ate bread and milk.",
+                            "zh": "吃了，我吃了面包和牛奶。",
+                            "pinyin": "Chī le, wǒ chī le miànbāo hé niúnǎi.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-03",
+            "number": 3,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Berkenalan di Taman",
+                "en": "Meeting at the Park",
+                "zh": "在公园认识"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Hai! Kamu tinggal di dekat taman ini?",
+                        "en": "Hi! Do you live near this park?",
+                        "zh": "嗨！你住在这个公园附近吗？",
+                        "pinyin": "Hāi! Nǐ zhù zài zhège gōngyuán fùjìn ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Iya, rumahku dekat sini.",
+                            "en": "Yes, my house is near here.",
+                            "zh": "是的，我家就在附近。",
+                            "pinyin": "Shì de, wǒ jiā jiù zài fùjìn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya punya pensil merah.",
+                            "en": "I have a red pencil.",
+                            "zh": "我有一支红铅笔。",
+                            "pinyin": "Wǒ yǒu yī zhī hóng qiānbǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Yuk kita main bersama!",
+                        "en": "Let us play together!",
+                        "zh": "我们一起玩吧！",
+                        "pinyin": "Wǒmen yīqǐ wán ba!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Meja ini berat sekali.",
+                            "en": "This table is very heavy.",
+                            "zh": "这张桌子很重。",
+                            "pinyin": "Zhè zhāng zhuōzi hěn zhòng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Ayo! Saya suka main bersama.",
+                            "en": "Let us go! I love playing together.",
+                            "zh": "好呀！我喜欢一起玩。",
+                            "pinyin": "Hǎo ya! Wǒ xǐhuan yīqǐ wán.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-04",
+            "number": 4,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Menyebutkan Hobi",
+                "en": "Sharing Hobbies",
+                "zh": "分享爱好"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Kamu paling suka melakukan apa saat libur?",
+                        "en": "Hello! What do you like doing on holidays?",
+                        "zh": "你好！放假时你最喜欢做什么？",
+                        "pinyin": "Nǐ hǎo! Fàngjià shí nǐ zuì xǐhuan zuò shénme?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya suka menggambar!",
+                            "en": "I love drawing!",
+                            "zh": "我喜欢画画！",
+                            "pinyin": "Wǒ xǐhuan huàhuà!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Kucingnya sedang tidur.",
+                            "en": "The cat is sleeping.",
+                            "zh": "小猫在睡觉。",
+                            "pinyin": "Xiǎomāo zài shuìjiào.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah keren! Biasanya kamu menggambar apa?",
+                        "en": "Wow cool! What do you usually draw?",
+                        "zh": "哇好酷！你通常画什么？",
+                        "pinyin": "Wa hǎo kù! Nǐ tōngcháng huà shénme?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Air ini sangat dingin.",
+                            "en": "This water is very cold.",
+                            "zh": "这水很冷。",
+                            "pinyin": "Zhè shuǐ hěn lěng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Saya suka menggambar hewan dan rumah.",
+                            "en": "I like drawing animals and houses.",
+                            "zh": "我喜欢画动物和房子。",
+                            "pinyin": "Wǒ xǐhuan huà dòngwù hé fángzi.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-05",
+            "number": 5,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Menanyakan Umur",
+                "en": "Asking Age",
+                "zh": "询问年龄"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Umurmu berapa tahun?",
+                        "en": "Hello! How old are you?",
+                        "zh": "你好！你今年几岁？",
+                        "pinyin": "Nǐ hǎo! Nǐ jīnnián jǐ suì?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Umur saya sepuluh tahun.",
+                            "en": "I am ten years old.",
+                            "zh": "我今年十岁。",
+                            "pinyin": "Wǒ jīnnián shí suì.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya minum jus jeruk.",
+                            "en": "I drink orange juice.",
+                            "zh": "我喝橙汁。",
+                            "pinyin": "Wǒ hē chéngzhī.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Kamu kelas berapa sekarang?",
+                        "en": "What grade are you in now?",
+                        "zh": "你现在上几年级？",
+                        "pinyin": "Nǐ xiànzài shàng jǐ niánjí?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Pintu kelas berwarna cokelat.",
+                            "en": "The classroom door is brown.",
+                            "zh": "教室的门是棕色的。",
+                            "pinyin": "Jiàoshì de mén shì zōngsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Saya kelas empat SD.",
+                            "en": "I am in fourth grade.",
+                            "zh": "我上四年级。",
+                            "pinyin": "Wǒ shàng sì niánjí.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-06",
+            "number": 6,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Asal Daerah",
+                "en": "Where Are You From",
+                "zh": "你来自哪里"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Hai! Kamu berasal dari kota mana?",
+                        "en": "Hi! Which city are you from?",
+                        "zh": "嗨！你来自哪个城市？",
+                        "pinyin": "Hāi! Nǐ láizì nǎge chéngshì?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya berasal dari Yogyakarta.",
+                            "en": "I am from Yogyakarta.",
+                            "zh": "我来自日惹。",
+                            "pinyin": "Wǒ láizì Rìrě.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka makan apel.",
+                            "en": "I like eating apples.",
+                            "zh": "我喜欢吃苹果。",
+                            "pinyin": "Wǒ xǐhuan chī píngguǒ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah, Yogyakarta kota yang indah! Kamu suka di sana?",
+                        "en": "Wow, Yogyakarta is lovely! Do you like it there?",
+                        "zh": "哇，日惹很美！你喜欢那里吗？",
+                        "pinyin": "Wa, Rìrě hěn měi! Nǐ xǐhuan nàlǐ ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Jam dinding menunjukkan angka tiga.",
+                            "en": "The wall clock shows three.",
+                            "zh": "挂钟指向三点。",
+                            "pinyin": "Guàzhōng zhǐxiàng sāndiǎn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Suka sekali, orangnya ramah!",
+                            "en": "Yes very much, people are friendly!",
+                            "zh": "非常喜欢，那里的人很友好！",
+                            "pinyin": "Fēicháng xǐhuan, nàlǐ de rén hěn yǒuhǎo!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-07",
+            "number": 7,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Salam Pagi Ceria",
+                "en": "Cheerful Morning Greeting",
+                "zh": "愉快的早安问候"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat pagi! Kamu semangat hari ini?",
+                        "en": "Good morning! Are you excited today?",
+                        "zh": "早上好！你今天有精神吗？",
+                        "pinyin": "Zǎoshang hǎo! Nǐ jīntiān yǒu jīngshén ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Selamat pagi! Saya sangat semangat!",
+                            "en": "Good morning! I am very excited!",
+                            "zh": "早上好！我很有精神！",
+                            "pinyin": "Zǎoshang hǎo! Wǒ hěn yǒu jīngshén!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Bola itu bundar.",
+                            "en": "That ball is round.",
+                            "zh": "那个球是圆的。",
+                            "pinyin": "Nàge qiú shì yuán de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Hari ini kita mau belajar apa?",
+                        "en": "What shall we learn today?",
+                        "zh": "今天我们要学什么？",
+                        "pinyin": "Jīntiān wǒmen yào xué shénme?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Topi saya tertinggal.",
+                            "en": "My hat was left behind.",
+                            "zh": "我的帽子落下了。",
+                            "pinyin": "Wǒ de màozi làxià le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Kita belajar bahasa dan gambar!",
+                            "en": "Let us learn languages and pictures!",
+                            "zh": "我们学习语言和图片！",
+                            "pinyin": "Wǒmen xuéxí yǔyán hé túpiàn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-08",
+            "number": 8,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Berpamitan Sopan",
+                "en": "Saying Goodbye Politely",
+                "zh": "礼貌告别"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Sudah sore, aku harus pulang dulu ya!",
+                        "en": "It is afternoon, I have to go home now!",
+                        "zh": "天晚了，我得先回家了！",
+                        "pinyin": "Tiān wǎn le, wǒ děi xiān huíjiā le!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Baik, hati-hati di jalan ya!",
+                            "en": "Okay, be careful on the way!",
+                            "zh": "好的，路上小心哦！",
+                            "pinyin": "Hǎo de, lùshang xiǎoxīn o!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka es krim.",
+                            "en": "I like ice cream.",
+                            "zh": "我喜欢冰淇淋。",
+                            "pinyin": "Wǒ xǐhuan bīngqílín.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Sampai jumpa besok lagi!",
+                        "en": "See you again tomorrow!",
+                        "zh": "明天见！",
+                        "pinyin": "Míngtiān jiàn!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kursinya ada dua.",
+                            "en": "There are two chairs.",
+                            "zh": "有两把椅子。",
+                            "pinyin": "Yǒu liǎng bǎ yǐzi.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sampai jumpa besok! Dadah!",
+                            "en": "See you tomorrow! Bye!",
+                            "zh": "明天见！拜拜！",
+                            "pinyin": "Míngtiān jiàn! Bàibài!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-09",
+            "number": 9,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Mengucapkan Terima Kasih",
+                "en": "Saying Thank You",
+                "zh": "表达感谢"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Ini pensil warna untukmu, silakan pakai!",
+                        "en": "Here are colored pencils for you, go ahead!",
+                        "zh": "这些彩色铅笔给你用吧！",
+                        "pinyin": "Zhèxiē cǎisè qiānbǐ gěi nǐ yòng ba!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Terima kasih banyak, kamu baik sekali!",
+                            "en": "Thank you so much, you are very kind!",
+                            "zh": "非常感谢，你真好！",
+                            "pinyin": "Fēicháng gǎnxiè, nǐ zhēn hǎo!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Langit hari ini mendung.",
+                            "en": "The sky is cloudy today.",
+                            "zh": "今天天空多云。",
+                            "pinyin": "Jīntiān tiānkōng duōyún.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Sama-sama! Kalau butuh penghapus bilang ya.",
+                        "en": "You are welcome! Tell me if you need an eraser.",
+                        "zh": "不客气！需要橡皮的话告诉我。",
+                        "pinyin": "Bù kèqi! Xūyào xiàngpí dehuà gàosu wǒ.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kertasnya sudah habis.",
+                            "en": "The paper is gone.",
+                            "zh": "纸已经用完了。",
+                            "pinyin": "Zhǐ yǐjīng yòngwán le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Siap, terima kasih teman!",
+                            "en": "Got it, thank you friend!",
+                            "zh": "好的，谢谢朋友！",
+                            "pinyin": "Hǎo de, xièxie péngyou!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-10",
+            "number": 10,
+            "scenario": "perkenalan",
+            "title": {
+                "id": "Meminta Maaf Ramah",
+                "en": "Apologizing Kindly",
+                "zh": "友好道歉"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Ups, maaf ya aku tidak sengaja menyenggol bukumu!",
+                        "en": "Oops, sorry I accidentally bumped your book!",
+                        "zh": "哎呀，对不起我不小心碰到了你的书！",
+                        "pinyin": "Āiyā, duìbuqǐ wǒ bù xiǎoxīn pèngdào le nǐ de shū!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Tidak apa-apa, jangan khawatir!",
+                            "en": "It is okay, do not worry!",
+                            "zh": "没关系，别担心！",
+                            "pinyin": "Méi guānxi, bié dānxīn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Besok hari Minggu.",
+                            "en": "Tomorrow is Sunday.",
+                            "zh": "明天是星期天。",
+                            "pinyin": "Míngtiān shì Xīngqītiān.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ini aku bantu rapikan lagi ya.",
+                        "en": "Let me help tidy it up again.",
+                        "zh": "我帮你重新整理好吧。",
+                        "pinyin": "Wǒ bāng nǐ chóngxīn zhěnglǐ hǎo ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Lampu kelas menyala terang.",
+                            "en": "The classroom lamp is bright.",
+                            "zh": "教室的灯很亮。",
+                            "pinyin": "Jiàoshì de dēng hěn liàng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih sudah membantu!",
+                            "en": "Thank you for helping!",
+                            "zh": "谢谢你的帮忙！",
+                            "pinyin": "Xièxie nǐ de bāngmáng!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-11",
+            "number": 11,
+            "scenario": "restoran",
+            "title": {
+                "id": "Pesan Nasi Goreng",
+                "en": "Order Fried Rice",
+                "zh": "点炒饭"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat datang! Mau pesan makanan apa?",
+                        "en": "Welcome! What food would you like to order?",
+                        "zh": "欢迎光临！您想点什么菜？",
+                        "pinyin": "Huānyíng guānglín! Nín xiǎng diǎn shénme cài?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya mau pesan nasi goreng satu.",
+                            "en": "I would like one fried rice please.",
+                            "zh": "我要一份炒饭。",
+                            "pinyin": "Wǒ yào yī fèn chǎofàn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau pinjam penggaris.",
+                            "en": "I want to borrow a ruler.",
+                            "zh": "我想借尺子。",
+                            "pinyin": "Wǒ xiǎng jiè chǐzi.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mau pedas atau tidak pedas?",
+                        "en": "Spicy or not spicy?",
+                        "zh": "要辣的还是不辣的？",
+                        "pinyin": "Yào là de háishi bù là de?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Hari ini sangat cerah.",
+                            "en": "Today is very sunny.",
+                            "zh": "今天天气很晴朗。",
+                            "pinyin": "Jīntiān tiānqì hěn qínglǎng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Tidak pedas ya, terima kasih.",
+                            "en": "Not spicy please, thank you.",
+                            "zh": "不要辣，谢谢。",
+                            "pinyin": "Bùyào là, xièxie.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-12",
+            "number": 12,
+            "scenario": "restoran",
+            "title": {
+                "id": "Pesan Semangkuk Mi",
+                "en": "Order a Bowl of Noodles",
+                "zh": "点一碗面条"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Hari ini ada mi ayam hangat. Mau coba?",
+                        "en": "Hello! We have warm chicken noodles today. Want to try?",
+                        "zh": "你好！今天有热腾腾的鸡肉面，想试试吗？",
+                        "pinyin": "Nǐ hǎo! Jīntiān yǒu rèténgténg de jīròumiàn, xiǎng shìshi ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Mau! Satu mangkuk mi ayam ya.",
+                            "en": "Yes! One bowl of chicken noodles please.",
+                            "zh": "要！来一碗鸡肉面。",
+                            "pinyin": "Yào! Lái yī wǎn jīròumiàn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Tas saya berwarna biru.",
+                            "en": "My bag is blue.",
+                            "zh": "我的包是蓝色的。",
+                            "pinyin": "Wǒ de bāo shì lánsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Minumnya mau apa?",
+                        "en": "What drink would you like?",
+                        "zh": "想喝点什么？",
+                        "pinyin": "Xiǎng hē diǎn shénme?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kucing itu lucu sekali.",
+                            "en": "That cat is very cute.",
+                            "zh": "那只猫很可爱。",
+                            "pinyin": "Nà zhī māo hěn kěài.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Segelas air putih saja.",
+                            "en": "Just a glass of plain water.",
+                            "zh": "只要一杯白开水。",
+                            "pinyin": "Zhǐyào yī bēi báikāishuǐ.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-13",
+            "number": 13,
+            "scenario": "restoran",
+            "title": {
+                "id": "Memilih Jus Buah",
+                "en": "Choosing Fruit Juice",
+                "zh": "选择果汁"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Kami punya jus mangga dan jus jeruk segar. Pilih yang mana?",
+                        "en": "We have fresh mango and orange juice. Which one?",
+                        "zh": "我们有新鲜芒果汁和橙汁，选哪一种？",
+                        "pinyin": "Wǒmen yǒu xīnxiān mángguǒzhī hé chéngzhī, xuǎn nǎ yī zhǒng?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya pilih jus mangga!",
+                            "en": "I choose mango juice!",
+                            "zh": "我选芒果汁！",
+                            "pinyin": "Wǒ xuǎn mángguǒzhī!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Sepeda saya di depan.",
+                            "en": "My bike is outside.",
+                            "zh": "我的自行车在外面。",
+                            "pinyin": "Wǒ de zìxíngchē zài wàimiàn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mau pakai es batu sedikit?",
+                        "en": "Would you like a little ice?",
+                        "zh": "要加一点冰块吗？",
+                        "pinyin": "Yào jiā yīdiǎn bīngkuài ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Rumah ini punya dua jendela.",
+                            "en": "This house has two windows.",
+                            "zh": "这房子有两扇窗。",
+                            "pinyin": "Zhè fángzi yǒu liǎng shàn chuāng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Iya, es batunya sedikit saja ya.",
+                            "en": "Yes, just a little ice please.",
+                            "zh": "好的，少放一点冰。",
+                            "pinyin": "Hǎo de, shǎo fàng yīdiǎn bīng.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-14",
+            "number": 14,
+            "scenario": "restoran",
+            "title": {
+                "id": "Minta Buku Menu",
+                "en": "Asking for the Menu",
+                "zh": "请给我菜单"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Silakan duduk! Ada yang bisa saya bantu?",
+                        "en": "Please have a seat! How can I help you?",
+                        "zh": "请坐！请问有什么可以帮您？",
+                        "pinyin": "Qǐng zuò! Qǐngwèn yǒu shénme kěyǐ bāng nín?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Boleh saya lihat buku menunya?",
+                            "en": "May I see the menu please?",
+                            "zh": "请给我看一下菜单好吗？",
+                            "pinyin": "Qǐng gěi wǒ kàn yīxià càidān hǎo ma?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya lupa membawa payung.",
+                            "en": "I forgot my umbrella.",
+                            "zh": "我忘带雨伞了。",
+                            "pinyin": "Wǒ wàng dài yǔsǎn le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ini menunya, ada gambar makanannya juga!",
+                        "en": "Here is the menu with food pictures too!",
+                        "zh": "这是菜单，上面还有食物图片！",
+                        "pinyin": "Zhè shì càidān, shàngmiàn hái yǒu shíwù túpiàn!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Papan tulisnya bersih.",
+                            "en": "The whiteboard is clean.",
+                            "zh": "白板很干净。",
+                            "pinyin": "Báibǎn hěn gānjìng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih! Gambarnya jelas sekali.",
+                            "en": "Thank you! The pictures are very clear.",
+                            "zh": "谢谢！图片非常清楚。",
+                            "pinyin": "Xièxie! Túpiàn fēicháng qīngchu.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-15",
+            "number": 15,
+            "scenario": "restoran",
+            "title": {
+                "id": "Pesan Es Krim",
+                "en": "Ordering Ice Cream",
+                "zh": "点冰淇淋"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo adik! Mau es krim rasa cokelat atau stroberi?",
+                        "en": "Hi kid! Chocolate or strawberry ice cream?",
+                        "zh": "你好小朋友！要巧克力味还是草莓味冰淇淋？",
+                        "pinyin": "Nǐ hǎo xiǎopéngyou! Yào qiǎokèlì wèi háishi cǎoméi wèi bīngqílín?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya mau rasa cokelat!",
+                            "en": "I want chocolate flavor!",
+                            "zh": "我要巧克力味！",
+                            "pinyin": "Wǒ yào qiǎokèlì wèi!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau menulis surat.",
+                            "en": "I want to write a letter.",
+                            "zh": "我想写信。",
+                            "pinyin": "Wǒ xiǎng xiěxìn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mau pakai mangkuk atau kerucut?",
+                        "en": "In a cup or a cone?",
+                        "zh": "要杯装还是蛋筒？",
+                        "pinyin": "Yào bēizhuāng háishi dàntǒng?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepatu ini warna putih.",
+                            "en": "These shoes are white.",
+                            "zh": "这双鞋是白色的。",
+                            "pinyin": "Zhè shuāng xié shì báisè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Pakai mangkuk saja biar tidak tumpah.",
+                            "en": "In a cup please so it does not spill.",
+                            "zh": "用杯子吧，不容易洒。",
+                            "pinyin": "Yòng bēizi ba, bù róngyì sǎ.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-16",
+            "number": 16,
+            "scenario": "restoran",
+            "title": {
+                "id": "Minta Sendok Tambahan",
+                "en": "Asking for a Spoon",
+                "zh": "要一把勺子"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Ini sup ayamnya sudah datang! Selamat makan.",
+                        "en": "Here is your chicken soup! Enjoy your meal.",
+                        "zh": "您的鸡汤来了！请慢用。",
+                        "pinyin": "Nín de jītāng lái le! Qǐng màn yòng.",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Terima kasih! Boleh minta sendok satu?",
+                            "en": "Thank you! May I have a spoon please?",
+                            "zh": "谢谢！可以给我一把勺子吗？",
+                            "pinyin": "Xièxie! Kěyǐ gěi wǒ yī bǎ sháozi ma?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Bulan bersinar di malam hari.",
+                            "en": "The moon shines at night.",
+                            "zh": "月亮在晚上发光。",
+                            "pinyin": "Yuèliang zài wǎnshang fāguāng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Tentu, ini sendok bersihnya!",
+                        "en": "Of course, here is a clean spoon!",
+                        "zh": "当然，这是干净的勺子！",
+                        "pinyin": "Dāngrán, zhè shì gānjìng de sháozi!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya sedang membaca komik.",
+                            "en": "I am reading a comic.",
+                            "zh": "我在看漫画。",
+                            "pinyin": "Wǒ zài kàn mànhuà.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih banyak!",
+                            "en": "Thank you very much!",
+                            "zh": "非常感谢！",
+                            "pinyin": "Fēicháng gǎnxiè!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-17",
+            "number": 17,
+            "scenario": "restoran",
+            "title": {
+                "id": "Memuji Masakan Enak",
+                "en": "Complimenting Tasty Food",
+                "zh": "夸赞食物美味"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Bagaimana rasa nasi uduknya?",
+                        "en": "How does the coconut rice taste?",
+                        "zh": "椰浆饭味道怎么样？",
+                        "pinyin": "Yējiāngfàn wèidào zěnmeyàng?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Enak sekali! Saya suka!",
+                            "en": "Very delicious! I love it!",
+                            "zh": "非常好吃！我很喜欢！",
+                            "pinyin": "Fēicháng hǎochī! Wǒ hěn xǐhuan!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Lampu jalan sudah mati.",
+                            "en": "The street light is off.",
+                            "zh": "路灯已经关了。",
+                            "pinyin": "Lùdēng yǐjīng guān le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Senang mendengarnya! Mau tambah teh hangat?",
+                        "en": "Happy to hear that! Want some warm tea?",
+                        "zh": "很高兴听你这么说！要来杯热茶吗？",
+                        "pinyin": "Hěn gāoxìng tīng nǐ zhème shuō! Yào lái bēi rèchá ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Pohon itu sangat tinggi.",
+                            "en": "That tree is very tall.",
+                            "zh": "那棵树很高。",
+                            "pinyin": "Nà kē shù hěn gāo.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Boleh, satu cangkir teh hangat ya.",
+                            "en": "Yes please, one cup of warm tea.",
+                            "zh": "好的，来一杯热茶吧。",
+                            "pinyin": "Hǎo de, lái yī bēi rèchá ba.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-18",
+            "number": 18,
+            "scenario": "restoran",
+            "title": {
+                "id": "Pesan Roti Bakar",
+                "en": "Ordering Toast",
+                "zh": "点烤面包"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat pagi! Mau roti bakar keju atau selai kacang?",
+                        "en": "Good morning! Cheese toast or peanut butter toast?",
+                        "zh": "早上好！要芝士吐司还是花生酱吐司？",
+                        "pinyin": "Zǎoshang hǎo! Yào zhīshì tǔsī háishi huāshēngjiàng tǔsī?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya mau roti bakar keju!",
+                            "en": "I want cheese toast!",
+                            "zh": "我要芝士吐司！",
+                            "pinyin": "Wǒ yào zhīshì tǔsī!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Baju saya sudah kering.",
+                            "en": "My shirt is dry.",
+                            "zh": "我的衣服干了。",
+                            "pinyin": "Wǒ de yīfu gān le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Dimakan di sini atau dibungkus?",
+                        "en": "For here or to go?",
+                        "zh": "在这里吃还是打包？",
+                        "pinyin": "Zài zhèlǐ chī háishi dǎbāo?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Awan di langit putih sekali.",
+                            "en": "Clouds in the sky are very white.",
+                            "zh": "天上的云很白。",
+                            "pinyin": "Tiānshang de yún hěn bái.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Makan di sini saja ya.",
+                            "en": "For here please.",
+                            "zh": "在这里吃。",
+                            "pinyin": "Zài zhèlǐ chī.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-19",
+            "number": 19,
+            "scenario": "restoran",
+            "title": {
+                "id": "Membayar di Kasir",
+                "en": "Paying at the Cashier",
+                "zh": "在收银台付款"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Sudah selesai makannya? Semuanya dua puluh ribu rupiah.",
+                        "en": "Finished eating? Total is twenty thousand rupiah.",
+                        "zh": "吃好了吗？一共两万印尼盾。",
+                        "pinyin": "Chīhǎo le ma? Yīgòng liǎngwàn Yìnnídùn.",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ini uangnya, terima kasih!",
+                            "en": "Here is the money, thank you!",
+                            "zh": "这是钱，谢谢！",
+                            "pinyin": "Zhè shì qián, xièxie!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau cuci tangan dulu.",
+                            "en": "I want to wash hands first.",
+                            "zh": "我想先洗手。",
+                            "pinyin": "Wǒ xiǎng xiān xǐshǒu.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Terima kasih sudah datang! Hati-hati di jalan.",
+                        "en": "Thank you for coming! Safe trip home.",
+                        "zh": "谢谢光临！路上小心。",
+                        "pinyin": "Xièxie guānglín! Lùshang xiǎoxīn.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Burung itu terbang tinggi.",
+                            "en": "That bird flies high.",
+                            "zh": "那只鸟飞得很高。",
+                            "pinyin": "Nà zhī niǎo fēi de hěn gāo.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sama-sama, sampai jumpa lagi!",
+                            "en": "You are welcome, see you again!",
+                            "zh": "不客气，下次见！",
+                            "pinyin": "Bù kèqi, xiàcì jiàn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-20",
+            "number": 20,
+            "scenario": "restoran",
+            "title": {
+                "id": "Memilih Buah Segar",
+                "en": "Picking Fresh Fruit",
+                "zh": "挑选新鲜水果"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Setelah makan, mau buah potong semangka atau pisang?",
+                        "en": "After the meal, watermelon slices or banana?",
+                        "zh": "饭后想吃西瓜还是香蕉？",
+                        "pinyin": "Fànhòu xiǎng chī xīguā háishi xiāngjiāo?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya suka semangka yang manis!",
+                            "en": "I like sweet watermelon!",
+                            "zh": "我喜欢甜甜的西瓜！",
+                            "pinyin": "Wǒ xǐhuan tiántián de xīguā!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Pensil ini sangat tajam.",
+                            "en": "This pencil is very sharp.",
+                            "zh": "这支铅笔很尖。",
+                            "pinyin": "Zhè zhī qiānbǐ hěn jiān.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ini sepiring semangka segar untukmu.",
+                        "en": "Here is a plate of fresh watermelon for you.",
+                        "zh": "这是一盘新鲜西瓜给你。",
+                        "pinyin": "Zhè shì yī pán xīnxiān xīguā gěi nǐ.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Bantalnya sangat empuk.",
+                            "en": "The pillow is very soft.",
+                            "zh": "枕头很软。",
+                            "pinyin": "Zhěntou hěn ruǎn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Wah segar sekali, terima kasih!",
+                            "en": "Wow so fresh, thank you!",
+                            "zh": "哇真新鲜，谢谢！",
+                            "pinyin": "Wa zhēn xīnxiān, xièxie!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-21",
+            "number": 21,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Pinjam Penghapus",
+                "en": "Borrow an Eraser",
+                "zh": "借橡皮"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Kamu terlihat mencari sesuatu. Butuh bantuan?",
+                        "en": "You look like you are searching for something. Need help?",
+                        "zh": "你好像在找东西，需要帮忙吗？",
+                        "pinyin": "Nǐ hǎoxiàng zài zhǎo dōngxi, xūyào bāngmáng ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Boleh saya pinjam penghapus sebentar?",
+                            "en": "May I borrow an eraser for a moment?",
+                            "zh": "可以借我一下橡皮吗？",
+                            "pinyin": "Kěyǐ jiè wǒ yīxià xiàngpí ma?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka makan bakso.",
+                            "en": "I like eating meatballs.",
+                            "zh": "我喜欢吃肉丸。",
+                            "pinyin": "Wǒ xǐhuan chī ròuwán.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Tentu! Ini penghapusnya, pakai saja.",
+                        "en": "Sure! Here is the eraser, go ahead.",
+                        "zh": "当然！给你橡皮，用吧。",
+                        "pinyin": "Dāngrán! Gěi nǐ xiàngpí, yòng ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Hujan turun sangat deras.",
+                            "en": "The rain is falling heavily.",
+                            "zh": "雨下得很大。",
+                            "pinyin": "Yǔ xià de hěn dà.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih! Nanti langsung aku kembalikan.",
+                            "en": "Thank you! I will return it right away.",
+                            "zh": "谢谢！我用完马上还你。",
+                            "pinyin": "Xièxie! Wǒ yòngwán mǎshàng huán nǐ.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-22",
+            "number": 22,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Tanya Pelajaran Hari Ini",
+                "en": "Ask About Today's Lesson",
+                "zh": "问今天的课程"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Kamu sudah siap belajar hari ini?",
+                        "en": "Hello! Are you ready to study today?",
+                        "zh": "你好！今天准备好学习了吗？",
+                        "pinyin": "Nǐ hǎo! Jīntiān zhǔnbèi hǎo xuéxí le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Siap! Hari ini pelajaran apa ya?",
+                            "en": "Ready! What subject do we have today?",
+                            "zh": "准备好了！今天上什么课？",
+                            "pinyin": "Zhǔnbèi hǎo le! Jīntiān shàng shénme kè?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Kucingku berwarna oranye.",
+                            "en": "My cat is orange.",
+                            "zh": "我的猫是橘色的。",
+                            "pinyin": "Wǒ de māo shì júsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Hari ini kita belajar Matematika dan Menggambar!",
+                        "en": "Today we have Math and Drawing!",
+                        "zh": "今天我们上数学和画画课！",
+                        "pinyin": "Jīntiān wǒmen shàng shùxué hé huàhuà kè!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Mobil itu berwarna merah.",
+                            "en": "That car is red.",
+                            "zh": "那辆车是红色的。",
+                            "pinyin": "Nà liàng chē shì hóngsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Asyik! Saya suka menggambar.",
+                            "en": "Yay! I love drawing.",
+                            "zh": "太好了！我喜欢画画。",
+                            "pinyin": "Tài hǎo le! Wǒ xǐhuan huàhuà.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-23",
+            "number": 23,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Minta Guru Menulis Pelan",
+                "en": "Ask Teacher to Write Slowly",
+                "zh": "请老师写慢一点"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Apakah tulisan di papan sudah jelas?",
+                        "en": "Is the writing on the board clear?",
+                        "zh": "黑板上的字看清楚了吗？",
+                        "pinyin": "Hēibǎn shàng de zì kàn qīngchu le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Sudah, tapi boleh agak lebih besar sedikit?",
+                            "en": "Yes, could it be a little bigger please?",
+                            "zh": "看清了，可以写大一点吗？",
+                            "pinyin": "Kànqīng le, kěyǐ xiě dà yīdiǎn ma?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau makan siang.",
+                            "en": "I want to eat lunch.",
+                            "zh": "我想吃午饭。",
+                            "pinyin": "Wǒ xiǎng chī wǔfàn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Tentu! Ibu tulis lebih besar dan jelas ya.",
+                        "en": "Of course! I will write bigger and clearer.",
+                        "zh": "当然！老师写大一点、清楚一点。",
+                        "pinyin": "Dāngrán! Lǎoshī xiě dà yīdiǎn, qīngchu yīdiǎn.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepatu ini sangat nyaman.",
+                            "en": "These shoes are very comfy.",
+                            "zh": "这双鞋很舒服。",
+                            "pinyin": "Zhè shuāng xié hěn shūfu.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih banyak, Bu Guru!",
+                            "en": "Thank you very much, Teacher!",
+                            "zh": "非常感谢老师！",
+                            "pinyin": "Fēicháng gǎnxiè lǎoshī!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-24",
+            "number": 24,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Istirahat di Kantin",
+                "en": "Break Time at Canteen",
+                "zh": "课间去食堂"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Bel istirahat sudah berbunyi! Mau ke kantin bersama?",
+                        "en": "Break time has started! Want to go to the canteen together?",
+                        "zh": "下课了！一起去食堂吗？",
+                        "pinyin": "Xiàkè le! Yīqǐ qù shítáng ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ayo! Aku bawa bekal dari rumah.",
+                            "en": "Let us go! I brought lunch from home.",
+                            "zh": "走吧！我从家里带了便当。",
+                            "pinyin": "Zǒu ba! Wǒ cóng jiālǐ dài le biàndāng.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Pensilku ada tiga.",
+                            "en": "I have three pencils.",
+                            "zh": "我有三支铅笔。",
+                            "pinyin": "Wǒ yǒu sān zhī qiānbǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah enak! Kita makan bareng di meja dekat taman ya.",
+                        "en": "Yum! Let us eat together by the garden table.",
+                        "zh": "真香！我们在花园旁的桌子一起吃吧。",
+                        "pinyin": "Zhēn xiāng! Wǒmen zài huāyuán páng de zhuōzi yīqǐ chī ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Jam tangan saya baru.",
+                            "en": "My watch is new.",
+                            "zh": "我的手表是新的。",
+                            "pinyin": "Wǒ de shǒubiǎo shì xīn de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Setuju! Tempatnya sejuk dan nyaman.",
+                            "en": "Agreed! That spot is cool and comfy.",
+                            "zh": "同意！那里凉快又舒服。",
+                            "pinyin": "Tóngyì! Nàlǐ liángkuai yòu shūfu.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-25",
+            "number": 25,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Belajar Kelompok",
+                "en": "Group Study",
+                "zh": "小组学习"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Kita satu kelompok untuk proyek poster! Kamu mau bagian apa?",
+                        "en": "We are in one group for the poster project! Which part do you want?",
+                        "zh": "我们一组做海报项目！你想负责哪部分？",
+                        "pinyin": "Wǒmen yī zǔ zuò hǎibào xiàngmù! Nǐ xiǎng fùzé nǎ bùfen?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya mau menggambar dan mewarnai!",
+                            "en": "I want to draw and color!",
+                            "zh": "我想负责画画和涂色！",
+                            "pinyin": "Wǒ xiǎng fùzé huàhuà hé túsè!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Hari ini anginnya kencang.",
+                            "en": "The wind is strong today.",
+                            "zh": "今天风很大。",
+                            "pinyin": "Jīntiān fēng hěn dà.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mantap! Aku yang menulis judulnya ya.",
+                        "en": "Great! I will write the title then.",
+                        "zh": "太棒了！那我来写标题。",
+                        "pinyin": "Tài bàng le! Nà wǒ lái xiě biāotí.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Pintu perpustakaan terbuka.",
+                            "en": "The library door is open.",
+                            "zh": "图书馆的门开着。",
+                            "pinyin": "Túshūguǎn de mén kāizhe.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Kerja sama yang bagus! Pasti rapi.",
+                            "en": "Great teamwork! It will look neat.",
+                            "zh": "合作愉快！一定很整齐。",
+                            "pinyin": "Hézuò yúkuài! Yīdìng hěn zhěngqí.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-26",
+            "number": 26,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Di Perpustakaan",
+                "en": "At the Library",
+                "zh": "在图书馆"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat datang di perpustakaan! Mau cari buku apa?",
+                        "en": "Welcome to the library! What book are you looking for?",
+                        "zh": "欢迎来到图书馆！你想找什么书？",
+                        "pinyin": "Huānyíng láidào túshūguǎn! Nǐ xiǎng zhǎo shénme shū?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya cari buku cerita bergambar.",
+                            "en": "I am looking for a picture storybook.",
+                            "zh": "我在找绘本故事书。",
+                            "pinyin": "Wǒ zài zhǎo huìběn gùshishū.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka berenang.",
+                            "en": "I like swimming.",
+                            "zh": "我喜欢游泳。",
+                            "pinyin": "Wǒ xǐhuan yóuyǒng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ada di rak nomor dua sebelah kanan ya!",
+                        "en": "They are on shelf number two on the right!",
+                        "zh": "在右边二号书架上哦！",
+                        "pinyin": "Zài yòubiān èr hào shūjià shàng o!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Bunga itu berwarna kuning.",
+                            "en": "That flower is yellow.",
+                            "zh": "那朵花是黄色的。",
+                            "pinyin": "Nà duǒ huā shì huángsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih! Saya segera ke sana.",
+                            "en": "Thank you! I will head there now.",
+                            "zh": "谢谢！我马上过去。",
+                            "pinyin": "Xièxie! Wǒ mǎshàng guòqù.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-27",
+            "number": 27,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Olahraga di Lapangan",
+                "en": "Sports on the Field",
+                "zh": "在操场运动"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Hari ini jam olahraga! Sudah pemanasan?",
+                        "en": "Today is PE class! Have you warmed up?",
+                        "zh": "今天是体育课！热身了吗？",
+                        "pinyin": "Jīntiān shì tǐyùkè! Rèshēn le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Sudah! Tadi peregangan leher dan bahu.",
+                            "en": "Yes! I stretched my neck and shoulders.",
+                            "zh": "热身了！刚做了颈部和肩部拉伸。",
+                            "pinyin": "Rèshēn le! Gāng zuò le jǐngbù hé jiānbù lāshēn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Meja belajar saya rapi.",
+                            "en": "My study desk is neat.",
+                            "zh": "我的书桌很整齐。",
+                            "pinyin": "Wǒ de shūzhuō hěn zhěngqí.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Bagus! Yuk kita jalan santai keliling lapangan.",
+                        "en": "Awesome! Let us walk around the field.",
+                        "zh": "很好！我们绕操场慢走吧。",
+                        "pinyin": "Hěn hǎo! Wǒmen rào cāochǎng mànzǒu ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kertas lipatnya warna hijau.",
+                            "en": "The origami paper is green.",
+                            "zh": "折纸是绿色的。",
+                            "pinyin": "Zhézhǐ shì lǜsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Ayo! Jangan lupa minum air setelahnya.",
+                            "en": "Let us go! Do not forget to drink water after.",
+                            "zh": "走吧！运动完别忘了喝水。",
+                            "pinyin": "Zǒu ba! Yùndòng wán bié wàng le hēshuǐ.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-28",
+            "number": 28,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Mengumpulkan Tugas",
+                "en": "Submitting Homework",
+                "zh": "交作业"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Apakah tugas menggambarmu sudah selesai?",
+                        "en": "Is your drawing homework finished?",
+                        "zh": "你的画画作业完成了吗？",
+                        "pinyin": "Nǐ de huàhuà zuòyè wánchéng le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Sudah selesai! Ini saya kumpulkan.",
+                            "en": "All done! Here I submit it.",
+                            "zh": "完成了！现在交上去。",
+                            "pinyin": "Wánchéng le! Xiànzài jiāo shàngqù.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau beli roti.",
+                            "en": "I want to buy bread.",
+                            "zh": "我想买面包。",
+                            "pinyin": "Wǒ xiǎng mǎi miànbāo.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah rapi sekali warnanya! Kamu hebat!",
+                        "en": "Wow the coloring is so neat! Well done!",
+                        "zh": "哇涂色真整齐！你真棒！",
+                        "pinyin": "Wa túsè zhēn zhěngqí! Nǐ zhēn bàng!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepeda motor itu cepat.",
+                            "en": "That motorbike is fast.",
+                            "zh": "那辆摩托车很快。",
+                            "pinyin": "Nà liàng mótuōchē hěn kuài.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih! Saya mengerjakannya dengan senang.",
+                            "en": "Thank you! I had fun making it.",
+                            "zh": "谢谢！我画得很开心。",
+                            "pinyin": "Xièxie! Wǒ huà de hěn kāixīn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-29",
+            "number": 29,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Tanya Jadwal Besok",
+                "en": "Asking Tomorrow's Schedule",
+                "zh": "问明天的课表"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Besok kita harus membawa alat apa saja?",
+                        "en": "What supplies should we bring tomorrow?",
+                        "zh": "明天我们需要带什么文具？",
+                        "pinyin": "Míngtiān wǒmen xūyào dài shénme wénjù?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Bawa buku gambar dan pensil warna!",
+                            "en": "Bring a sketchbook and colored pencils!",
+                            "zh": "带画本和彩色铅笔！",
+                            "pinyin": "Dài huàběn hé cǎisè qiānbǐ!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka minum susu.",
+                            "en": "I like drinking milk.",
+                            "zh": "我喜欢喝牛奶。",
+                            "pinyin": "Wǒ xǐhuan hē niúnǎi.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Oke, aku catat biar tidak lupa!",
+                        "en": "Okay, I will write it down so I do not forget!",
+                        "zh": "好的，我记下来免得忘记！",
+                        "pinyin": "Hǎo de, wǒ jì xiàlái miǎnde wàngjì!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Lantai kelas bersih sekali.",
+                            "en": "The class floor is very clean.",
+                            "zh": "教室地板很干净。",
+                            "pinyin": "Jiàoshì dìbǎn hěn gānjìng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Pintar! Sampai ketemu besok di kelas.",
+                            "en": "Smart! See you in class tomorrow.",
+                            "zh": "真聪明！明天教室见。",
+                            "pinyin": "Zhēn cōngming! Míngtiān jiàoshì jiàn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-30",
+            "number": 30,
+            "scenario": "sekolah",
+            "title": {
+                "id": "Merapikan Kelas",
+                "en": "Tidying the Classroom",
+                "zh": "整理教室"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Sebelum pulang, yuk kita rapikan meja dan kursi!",
+                        "en": "Before going home, let us tidy up desks and chairs!",
+                        "zh": "放学前，我们一起整理桌椅吧！",
+                        "pinyin": "Fàngxué qián, wǒmen yīqǐ zhěnglǐ zhuōyǐ ba!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ayo! Aku bantu merapikan buku di rak.",
+                            "en": "Let us go! I will organize books on the shelf.",
+                            "zh": "好呀！我来整理书架上的书。",
+                            "pinyin": "Hǎo ya! Wǒ lái zhěnglǐ shūjià shàng de shū.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka menonton film.",
+                            "en": "I like watching movies.",
+                            "zh": "我喜欢看电影。",
+                            "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah sekarang kelasnya jadi bersih dan rapi!",
+                        "en": "Wow the classroom looks so clean and neat now!",
+                        "zh": "哇现在教室变得又干净又整齐！",
+                        "pinyin": "Wa xiànzài jiàoshì biàn de yòu gānjìng yòu zhěngqí!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Topi merah ada di lemari.",
+                            "en": "The red hat is in the cabinet.",
+                            "zh": "红帽子在柜子里。",
+                            "pinyin": "Hóng màozi zài guìzi lǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Iya, jadi nyaman untuk belajar besok!",
+                            "en": "Yes, so comfy for learning tomorrow!",
+                            "zh": "是的，明天学习一定很舒服！",
+                            "pinyin": "Shì de, míngtiān xuéxí yīdìng hěn shūfu!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-31",
+            "number": 31,
+            "scenario": "rumah",
+            "title": {
+                "id": "Bangun Pagi & Rapikan Kasur",
+                "en": "Wake Up & Make the Bed",
+                "zh": "起床叠被子"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat pagi sayang! Sudah bangun?",
+                        "en": "Good morning dear! Are you awake?",
+                        "zh": "早上好宝贝！醒了吗？",
+                        "pinyin": "Zǎoshang hǎo bǎobèi! Xǐng le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Selamat pagi! Aku sedang merapikan selimut.",
+                            "en": "Good morning! I am folding my blanket.",
+                            "zh": "早上好！我正在叠被子。",
+                            "pinyin": "Zǎoshang hǎo! Wǒ zhèngzài dié bèizi.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya sedang di taman.",
+                            "en": "I am at the park.",
+                            "zh": "我在公园里。",
+                            "pinyin": "Wǒ zài gōngyuán lǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Anak pintar! Setelah ini sikat gigi ya.",
+                        "en": "Good job! Brush your teeth next okay.",
+                        "zh": "真乖！等会儿记得刷牙哦。",
+                        "pinyin": "Zhēn guāi! Děnghuìr jìde shuāyá o.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Bola basket ada di luar.",
+                            "en": "The basketball is outside.",
+                            "zh": "篮球在外面。",
+                            "pinyin": "Lánqiú zài wàimiàn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Siap! Aku langsung ke kamar mandi.",
+                            "en": "Got it! Heading to the bathroom now.",
+                            "zh": "好的！我马上去洗手间。",
+                            "pinyin": "Hǎo de! Wǒ mǎshàng qù xǐshǒujiān.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-32",
+            "number": 32,
+            "scenario": "rumah",
+            "title": {
+                "id": "Membantu di Dapur",
+                "en": "Helping in the Kitchen",
+                "zh": "在厨房帮忙"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Ibu mau masak sayur. Mau bantu cuci wortel?",
+                        "en": "Mom is cooking veggies. Want to help wash carrots?",
+                        "zh": "妈妈要做菜，想帮忙洗胡萝卜吗？",
+                        "pinyin": "Māma yào zuòcài, xiǎng bāngmáng xǐ húluóbo ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Mau banget! Aku cuci sampai bersih.",
+                            "en": "Yes I do! I will wash them clean.",
+                            "zh": "很想！我把它们洗干净。",
+                            "pinyin": "Hěn xiǎng! Wǒ bǎ tāmen xǐ gānjìng.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau bermain layangan.",
+                            "en": "I want to fly a kite.",
+                            "zh": "我想放风筝。",
+                            "pinyin": "Wǒ xiǎng fàng fēngzheng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Terima kasih banyak sudah membantu Ibu!",
+                        "en": "Thank you so much for helping Mom!",
+                        "zh": "非常感谢你帮妈妈的忙！",
+                        "pinyin": "Fēicháng gǎnxiè nǐ bāng māma de máng!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Buku cerita ini tebal.",
+                            "en": "This storybook is thick.",
+                            "zh": "这本故事书很厚。",
+                            "pinyin": "Zhè běn gùshishū hěn hòu.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sama-sama Bu, senang bisa bantu!",
+                            "en": "You are welcome Mom, happy to help!",
+                            "zh": "不客气妈妈，我很开心帮忙！",
+                            "pinyin": "Bù kèqi māma, wǒ hěn kāixīn bāngmáng!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-33",
+            "number": 33,
+            "scenario": "rumah",
+            "title": {
+                "id": "Menyiram Tanaman",
+                "en": "Watering the Plants",
+                "zh": "给植物浇水"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Tanaman di halaman terlihat kering. Yuk kita siram!",
+                        "en": "The plants in the yard look dry. Let us water them!",
+                        "zh": "院子里的植物看起来干了，我们去浇水吧！",
+                        "pinyin": "Yuànzi lǐ de zhíwù kàn qǐlái gān le, wǒmen qù jiāoshuǐ ba!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ayo! Aku ambil penyiram airnya.",
+                            "en": "Let us go! I will grab the watering can.",
+                            "zh": "走吧！我去拿浇水壶。",
+                            "pinyin": "Zǒu ba! Wǒ qù ná jiāoshuǐhú.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya sedang menggambar ikan.",
+                            "en": "I am drawing a fish.",
+                            "zh": "我在画鱼。",
+                            "pinyin": "Wǒ zài huà yú.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Siram perlahan di bagian tanahnya ya.",
+                        "en": "Pour gently onto the soil okay.",
+                        "zh": "慢慢浇在泥土上哦。",
+                        "pinyin": "Mànmàn jiāo zài nítǔ shàng o.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepatu ini basah.",
+                            "en": "These shoes are wet.",
+                            "zh": "这双鞋湿了。",
+                            "pinyin": "Zhè shuāng xié shī le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sudah! Bunganya jadi terlihat segar.",
+                            "en": "Done! The flowers look fresh now.",
+                            "zh": "浇好了！花看起来真精神。",
+                            "pinyin": "Jiāohǎo le! Huā kàn qǐlái zhēn jīngshén.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-34",
+            "number": 34,
+            "scenario": "rumah",
+            "title": {
+                "id": "Menyiapkan Tas Sekolah",
+                "en": "Packing the School Bag",
+                "zh": "整理书包"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Malam ini sudah menyiapkan buku untuk besok?",
+                        "en": "Have you packed your books for tomorrow tonight?",
+                        "zh": "今晚把明天的书整理好了吗？",
+                        "pinyin": "Jīnwǎn bǎ míngtiān de shū zhěnglǐ hǎo le ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Sudah! Buku dan kotak pensil sudah masuk tas.",
+                            "en": "Yes! Books and pencil case are in the bag.",
+                            "zh": "整理好了！书和铅笔盒都放进书包了。",
+                            "pinyin": "Zhěnglǐ hǎo le! Shū hé qiānbǐhé dōu fàngjìn shūbāo le.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau makan semangka.",
+                            "en": "I want to eat watermelon.",
+                            "zh": "我想吃西瓜。",
+                            "pinyin": "Wǒ xiǎng chī xīguā.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Hebat! Jadi besok pagi tidak terburu-buru.",
+                        "en": "Awesome! So tomorrow morning will be calm.",
+                        "zh": "太棒了！明天早上就不会手忙脚乱了。",
+                        "pinyin": "Tài bàng le! Míngtiān zǎoshang jiù bùhuì shǒumáng-jiǎoluàn le.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kipas anginnya berputar.",
+                            "en": "The fan is spinning.",
+                            "zh": "电风扇在转。",
+                            "pinyin": "Diànfēngshàn zài zhuàn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Betul! Sekarang waktunya istirahat.",
+                            "en": "Right! Now it is time to rest.",
+                            "zh": "没错！现在该休息了。",
+                            "pinyin": "Méicuò! Xiànzài gāi xiūxi le.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-35",
+            "number": 35,
+            "scenario": "rumah",
+            "title": {
+                "id": "Menonton Bersama Keluarga",
+                "en": "Watching with Family",
+                "zh": "和家人看节目"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Yuk nonton film kartun bersama di ruang keluarga!",
+                        "en": "Let us watch a cartoon together in the living room!",
+                        "zh": "来客厅一起看动画片吧！",
+                        "pinyin": "Lái kètīng yīqǐ kàn dònghuàpiàn ba!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ayo! Tolong nyalakan subtitelnya ya.",
+                            "en": "Let us go! Please turn on the subtitles.",
+                            "zh": "好呀！请帮我打开字幕哦。",
+                            "pinyin": "Hǎo ya! Qǐng bāng wǒ dǎkāi zìmù o.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau cuci sepatu.",
+                            "en": "I want to wash shoes.",
+                            "zh": "我想洗鞋。",
+                            "pinyin": "Wǒ xiǎng xǐ xié.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Sudah dinyalakan! Subtitelnya besar dan jelas.",
+                        "en": "Turned on! The subtitles are big and clear.",
+                        "zh": "打开了！字幕又大又清楚。",
+                        "pinyin": "Dǎkāi le! Zìmù yòu dà yòu qīngchu.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Jendelanya sudah ditutup.",
+                            "en": "The window is closed.",
+                            "zh": "窗户已经关上了。",
+                            "pinyin": "Chuānghu yǐjīng guānshàng le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Asyik! Terima kasih, seru banget!",
+                            "en": "Yay! Thank you, this is so fun!",
+                            "zh": "太好了！谢谢，真好看！",
+                            "pinyin": "Tài hǎo le! Xièxie, zhēn hǎokàn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-36",
+            "number": 36,
+            "scenario": "rumah",
+            "title": {
+                "id": "Merapikan Mainan",
+                "en": "Putting Away Toys",
+                "zh": "收拾玩具"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Setelah selesai main balok, ditaruh di mana ya?",
+                        "en": "After playing with blocks, where do they go?",
+                        "zh": "玩完积木后，应该放在哪里呀？",
+                        "pinyin": "Wánwán jīmù hòu, yīnggāi fàngzài nǎlǐ ya?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Dimasukkan kembali ke kotak mainan!",
+                            "en": "Put them back into the toy box!",
+                            "zh": "放回玩具箱里！",
+                            "pinyin": "Fànghuí wánjùxiāng lǐ!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Ditaruh di atas meja makan.",
+                            "en": "Put on the dining table.",
+                            "zh": "放在餐桌上。",
+                            "pinyin": "Fàngzài cānzhuō shàng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Benar sekali! Supaya tidak terinjak saat jalan.",
+                        "en": "Exactly right! So nobody steps on them.",
+                        "zh": "完全正确！这样走路就不会踩到了。",
+                        "pinyin": "Wánquán zhèngquè! Zhèyàng zǒulù jiù bùhuì cǎidào le.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Gelas ini penuh air.",
+                            "en": "This glass is full of water.",
+                            "zh": "这个杯子装满了水。",
+                            "pinyin": "Zhège bēizi zhuāngmǎn le shuǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sudah rapi semua! Kamarnya jadi lega.",
+                            "en": "All tidy now! The room feels spacious.",
+                            "zh": "全部收好了！房间宽敞多了。",
+                            "pinyin": "Quánbù shōuhǎo le! Fángjiān kuānchang duō le.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-37",
+            "number": 37,
+            "scenario": "rumah",
+            "title": {
+                "id": "Mencuci Tangan Sebelum Makan",
+                "en": "Washing Hands Before Eating",
+                "zh": "饭前洗手"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Makan malam sudah siap di meja!",
+                        "en": "Dinner is ready on the table!",
+                        "zh": "晚饭已经在桌子上准备好了！",
+                        "pinyin": "Wǎnfàn yǐjīng zài zhuōzi shàng zhǔnbèi hǎo le!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Sebentar, aku cuci tangan pakai sabun dulu!",
+                            "en": "One moment, I will wash my hands with soap first!",
+                            "zh": "等一下，我先用肥皂洗手！",
+                            "pinyin": "Děng yīxià, wǒ xiān yòng féizào xǐshǒu!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Aku mau tidur sekarang.",
+                            "en": "I want to sleep now.",
+                            "zh": "我现在想睡觉。",
+                            "pinyin": "Wǒ xiànzài xiǎng shuìjiào.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Bagus sekali! Tangan bersih bikin badan sehat.",
+                        "en": "Very good! Clean hands keep us healthy.",
+                        "zh": "真棒！干净的手让我们更健康。",
+                        "pinyin": "Zhēn bàng! Gānjìng de shǒu ràng wǒmen gèng jiànkāng.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Payung itu warna biru.",
+                            "en": "That umbrella is blue.",
+                            "zh": "那把伞是蓝色的。",
+                            "pinyin": "Nà bǎ sǎn shì lánsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sudah bersih! Yuk kita makan bersama.",
+                            "en": "All clean! Let us eat together.",
+                            "zh": "洗干净了！我们一起吃饭吧。",
+                            "pinyin": "Xǐ gānjìng le! Wǒmen yīqǐ chīfàn ba.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-38",
+            "number": 38,
+            "scenario": "rumah",
+            "title": {
+                "id": "Melipat Pakaian",
+                "en": "Folding Clothes",
+                "zh": "叠衣服"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Baju bersih sudah kering. Mau bantu melipat kaus kaki?",
+                        "en": "Clean laundry is dry. Want to help fold socks?",
+                        "zh": "洗好的衣服干了，想帮忙叠袜子吗？",
+                        "pinyin": "Xǐhǎo de yīfu gān le, xiǎng bāngmáng dié wàzi ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Mau! Aku cari pasangan yang warnanya sama.",
+                            "en": "Yes! I will match the same colors.",
+                            "zh": "好！我来找颜色相同的配成对。",
+                            "pinyin": "Hǎo! Wǒ lái zhǎo yánsè xiāngtóng de pèichéngduì.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau naik sepeda.",
+                            "en": "I want to ride a bike.",
+                            "zh": "我想骑自行车。",
+                            "pinyin": "Wǒ xiǎng qí zìxíngchē.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Wah cepat sekali! Semua pasangan kaus kaki rapi.",
+                        "en": "Wow so fast! Every pair of socks is neat.",
+                        "zh": "哇真快！每双袜子都很整齐。",
+                        "pinyin": "Wa zhēn kuài! Měi shuāng wàzi dōu hěn zhěngqí.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Lampu taman menyala.",
+                            "en": "The garden lamp is on.",
+                            "zh": "花园的灯亮了。",
+                            "pinyin": "Huāyuán de dēng liàng le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Jadi gampang dicari besok pagi!",
+                            "en": "Easy to find tomorrow morning!",
+                            "zh": "明天早上就很好找啦！",
+                            "pinyin": "Míngtiān zǎoshang jiù hěn hǎozhǎo la!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-39",
+            "number": 39,
+            "scenario": "rumah",
+            "title": {
+                "id": "Senam Ringan di Rumah",
+                "en": "Light Exercise at Home",
+                "zh": "在家做轻体操"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Sudah lama duduk belajar. Yuk gerak sebentar!",
+                        "en": "Been sitting studying for a while. Let us move a bit!",
+                        "zh": "坐着学习很久了，起来活动一下吧！",
+                        "pinyin": "Zuòzhe xuéxí hěnjiǔ le, qǐlái huódòng yīxià ba!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Ayo! Kita buka Buku Saku Senam Dasar.",
+                            "en": "Let us go! Let us open the Exercise Pocket Book.",
+                            "zh": "走吧！打开基础体操口袋手册。",
+                            "pinyin": "Zǒu ba! Dǎkāi jīchǔ tǐcāo kǒudài shǒucè.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau beli pensil.",
+                            "en": "I want to buy a pencil.",
+                            "zh": "我想买铅笔。",
+                            "pinyin": "Wǒ xiǎng mǎi qiānbǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Kita mulai dari peregangan leher dan bahu ya.",
+                        "en": "Let us start with neck and shoulder stretches.",
+                        "zh": "我们先从颈部和肩部拉伸开始吧。",
+                        "pinyin": "Wǒmen xiān cóng jǐngbù hé jiānbù lāshēn kāishǐ ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kursinya warna cokelat.",
+                            "en": "The chair is brown.",
+                            "zh": "椅子是棕色的。",
+                            "pinyin": "Yǐzi shì zōngsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Enak banget, badanku jadi segar lagi!",
+                            "en": "Feels great, my body feels fresh again!",
+                            "zh": "真舒服，身体又精神起来了！",
+                            "pinyin": "Zhēn shūfu, shēntǐ yòu jīngshén qǐlái le!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-40",
+            "number": 40,
+            "scenario": "rumah",
+            "title": {
+                "id": "Selamat Malam",
+                "en": "Good Night Routine",
+                "zh": "晚安习惯"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Sudah jam sembilan malam, waktunya tidur!",
+                        "en": "It is nine at night, time for bed!",
+                        "zh": "已经晚上九点了，该睡觉啦！",
+                        "pinyin": "Yǐjīng wǎnshang jiǔdiǎn le, gāi shuìjiào la!",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Baik! Aku sudah sikat gigi dan cuci muka.",
+                            "en": "Okay! I already brushed my teeth and washed my face.",
+                            "zh": "好的！我已经刷牙洗脸了。",
+                            "pinyin": "Hǎo de! Wǒ yǐjīng shuāyá xǐliǎn le.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau main bola.",
+                            "en": "I want to play soccer.",
+                            "zh": "我想踢足球。",
+                            "pinyin": "Wǒ xiǎng tī zúqiú.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Selamat malam, semoga mimpi indah!",
+                        "en": "Good night, sweet dreams!",
+                        "zh": "晚安，祝你好梦！",
+                        "pinyin": "Wǎnān, zhù nǐ hǎomèng!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Bunga mawar warna merah.",
+                            "en": "Roses are red.",
+                            "zh": "玫瑰花是红色的。",
+                            "pinyin": "Méiguīhuā shì hóngsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Selamat malam! Sampai besok pagi!",
+                            "en": "Good night! See you tomorrow morning!",
+                            "zh": "晚安！明天早上见！",
+                            "pinyin": "Wǎnān! Míngtiān zǎoshang jiàn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-41",
+            "number": 41,
+            "scenario": "belanja",
+            "title": {
+                "id": "Beli Buku Tulis",
+                "en": "Buy a Notebook",
+                "zh": "买笔记本"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat datang di toko alat tulis! Cari apa?",
+                        "en": "Welcome to the stationery shop! What do you need?",
+                        "zh": "欢迎来到文具店！想买什么？",
+                        "pinyin": "Huānyíng láidào wénjùdiàn! Xiǎng mǎi shénme?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya mau beli dua buku tulis.",
+                            "en": "I want to buy two notebooks.",
+                            "zh": "我想买两本笔记本。",
+                            "pinyin": "Wǒ xiǎng mǎi liǎng běn bǐjìběn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau tidur siang.",
+                            "en": "I want to take a nap.",
+                            "zh": "我想午睡。",
+                            "pinyin": "Wǒ xiǎng wǔshuì.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mau sampul gambar bintang atau hewan?",
+                        "en": "Star cover or animal cover?",
+                        "zh": "要星星封面还是动物封面？",
+                        "pinyin": "Yào xīngxing fēngmiàn háishi dòngwù fēngmiàn?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Langit malam penuh bintang.",
+                            "en": "The night sky is full of stars.",
+                            "zh": "夜空满是星星。",
+                            "pinyin": "Yèkōng mǎn shì xīngxing.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Saya pilih gambar hewan yang lucu!",
+                            "en": "I choose the cute animal cover!",
+                            "zh": "我选可爱的动物封面！",
+                            "pinyin": "Wǒ xuǎn kěài de dòngwù fēngmiàn!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-42",
+            "number": 42,
+            "scenario": "belanja",
+            "title": {
+                "id": "Tanya Harga Buah",
+                "en": "Asking Fruit Price",
+                "zh": "问水果价格"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Apel merah hari ini manis sekali.",
+                        "en": "Hello! Red apples are super sweet today.",
+                        "zh": "你好！今天的红苹果非常甜。",
+                        "pinyin": "Nǐ hǎo! Jīntiān de hóng píngguǒ fēicháng tián.",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Berapa harga tiga buah apel?",
+                            "en": "How much for three apples?",
+                            "zh": "三个苹果多少钱？",
+                            "pinyin": "Sān gè píngguǒ duōshao qián?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Rumah saya ada di sana.",
+                            "en": "My house is over there.",
+                            "zh": "我家在那边。",
+                            "pinyin": "Wǒ jiā zài nàbiān.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Tiga apel harganya lima belas ribu rupiah.",
+                        "en": "Three apples are fifteen thousand rupiah.",
+                        "zh": "三个苹果一万五千印尼盾。",
+                        "pinyin": "Sān gè píngguǒ yīwàn wǔqiān Yìnnídùn.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Papan ini sangat lebar.",
+                            "en": "This board is very wide.",
+                            "zh": "这块板很宽。",
+                            "pinyin": "Zhè kuài bǎn hěn kuān.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Baik, saya beli tiga ya!",
+                            "en": "Okay, I will buy three please!",
+                            "zh": "好的，我买三个！",
+                            "pinyin": "Hǎo de, wǒ mǎi sān gè!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-43",
+            "number": 43,
+            "scenario": "belanja",
+            "title": {
+                "id": "Beli Sepatu Baru",
+                "en": "Buying New Shoes",
+                "zh": "买新鞋"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Mau cari sepatu olahraga warna apa?",
+                        "en": "What color sneakers are you looking for?",
+                        "zh": "想找什么颜色的运动鞋？",
+                        "pinyin": "Xiǎng zhǎo shénme yánsè de yùndòngxié?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Saya suka warna biru tua dan putih.",
+                            "en": "I like dark blue and white.",
+                            "zh": "我喜欢深蓝色配白色。",
+                            "pinyin": "Wǒ xǐhuan shēnlánsè pèi báisè.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka makan sup.",
+                            "en": "I like eating soup.",
+                            "zh": "我喜欢喝汤。",
+                            "pinyin": "Wǒ xǐhuan hē tāng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Silakan dicoba dulu, pas ukurannya?",
+                        "en": "Please try them on, do they fit?",
+                        "zh": "请试穿一下，尺码合适吗？",
+                        "pinyin": "Qǐng shìchuān yīxià, chǐmǎ héshì ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Buku ini milik teman saya.",
+                            "en": "This book belongs to my friend.",
+                            "zh": "这本书是我朋友的。",
+                            "pinyin": "Zhè běn shū shì wǒ péngyou de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Pas banget dan empuk! Saya ambil ini.",
+                            "en": "Fits great and soft! I will take these.",
+                            "zh": "非常合脚又软！我要这双。",
+                            "pinyin": "Fēicháng héjiǎo yòu ruǎn! Wǒ yào zhè shuāng.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-44",
+            "number": 44,
+            "scenario": "belanja",
+            "title": {
+                "id": "Tanya Arah ke Toilet",
+                "en": "Asking Way to Restroom",
+                "zh": "问洗手间方向"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Permisi, ada yang bisa saya bantu?",
+                        "en": "Excuse me, can I help you?",
+                        "zh": "你好，请问需要帮忙吗？",
+                        "pinyin": "Nǐ hǎo, qǐngwèn xūyào bāngmáng ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Permisi, di mana letak toilet ya?",
+                            "en": "Excuse me, where is the restroom?",
+                            "zh": "请问洗手间在哪里？",
+                            "pinyin": "Qǐngwèn xǐshǒujiān zài nǎlǐ?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya suka menggambar bunga.",
+                            "en": "I like drawing flowers.",
+                            "zh": "我喜欢画花。",
+                            "pinyin": "Wǒ xǐhuan huà huā.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Lurus terus lalu belok kanan, ada papan petunjuknya.",
+                        "en": "Go straight then turn right, there is a sign.",
+                        "zh": "一直往前走再右转，有指示牌。",
+                        "pinyin": "Yīzhí wǎng qián zǒu zài yòuzhuǎn, yǒu zhǐshìpái.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kertas ini berwarna putih.",
+                            "en": "This paper is white.",
+                            "zh": "这张纸是白色的。",
+                            "pinyin": "Zhè zhāng zhǐ shì báisè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Jelas sekali, terima kasih banyak!",
+                            "en": "Very clear, thank you so much!",
+                            "zh": "很清楚，非常感谢！",
+                            "pinyin": "Hěn qīngchu, fēicháng gǎnxiè!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-45",
+            "number": 45,
+            "scenario": "belanja",
+            "title": {
+                "id": "Beli Roti di Toko Kue",
+                "en": "Buying Bread at Bakery",
+                "zh": "在面包店买面包"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Roti cokelat baru matang! Mau coba?",
+                        "en": "Chocolate bread just came out of the oven! Want some?",
+                        "zh": "巧克力面包刚出炉！要来一点吗？",
+                        "pinyin": "Qiǎokèlì miànbāo gāng chūlú! Yào lái yīdiǎn ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Mau! Saya beli dua roti cokelat.",
+                            "en": "Yes! I will buy two chocolate breads.",
+                            "zh": "要！我买两个巧克力面包。",
+                            "pinyin": "Yào! Wǒ mǎi liǎng gè qiǎokèlì miànbāo.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Bantal saya ada di kamar.",
+                            "en": "My pillow is in the room.",
+                            "zh": "我的枕头在房间里。",
+                            "pinyin": "Wǒ de zhěntou zài fángjiān lǐ.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Mau pakai tas kain sendiri?",
+                        "en": "Do you have your own cloth bag?",
+                        "zh": "您自己带布袋了吗？",
+                        "pinyin": "Nín zìjǐ dài bùdài le ma?",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Matahari bersinar terang.",
+                            "en": "The sun shines brightly.",
+                            "zh": "阳光很灿烂。",
+                            "pinyin": "Yángguāng hěn cànlàn.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Iya, saya bawa tas kain dari rumah!",
+                            "en": "Yes, I brought a cloth bag from home!",
+                            "zh": "是的，我从家带了环保袋！",
+                            "pinyin": "Shì de, wǒ cóng jiā dài le huánbǎodài!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-46",
+            "number": 46,
+            "scenario": "belanja",
+            "title": {
+                "id": "Naik Bus Kota",
+                "en": "Taking the City Bus",
+                "zh": "坐公交车"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Halo! Bus ini menuju ke taman kota ya?",
+                        "en": "Hello! Does this bus go to the city park?",
+                        "zh": "你好！这辆公交车去城市公园吗？",
+                        "pinyin": "Nǐ hǎo! Zhè liàng gōngjiāochē qù chéngshì gōngyuán ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Iya benar, berhenti di halte depan taman.",
+                            "en": "Yes right, it stops right in front of the park.",
+                            "zh": "是的，就在公园门口那站停。",
+                            "pinyin": "Shì de, jiù zài gōngyuán ménkǒu nà zhàn tíng.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya lupa membawa pensil.",
+                            "en": "I forgot my pencil.",
+                            "zh": "我忘带铅笔了。",
+                            "pinyin": "Wǒ wàng dài qiānbǐ le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Terima kasih! Kita lihat papan nama halte di layar ya.",
+                        "en": "Thank you! Let us watch the stop names on the screen.",
+                        "zh": "谢谢！我们看屏幕上的站名吧。",
+                        "pinyin": "Xièxie! Wǒmen kàn píngmù shàng de zhànmíng ba.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepeda ini punya lonceng.",
+                            "en": "This bike has a bell.",
+                            "zh": "这辆自行车有车铃。",
+                            "pinyin": "Zhè liàng zìxíngchē yǒu chēlíng.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Ide bagus! Layarnya sangat membantu.",
+                            "en": "Good idea! The display is super helpful.",
+                            "zh": "好主意！屏幕提示太有帮助了。",
+                            "pinyin": "Hǎo zhǔyi! Píngmù tíshì tài yǒu bāngzhù le.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-47",
+            "number": 47,
+            "scenario": "belanja",
+            "title": {
+                "id": "Beli Tiket Museum",
+                "en": "Buying Museum Tickets",
+                "zh": "买博物馆门票"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Selamat datang di Museum Sains! Berapa tiket?",
+                        "en": "Welcome to the Science Museum! How many tickets?",
+                        "zh": "欢迎来到科学博物馆！要几张票？",
+                        "pinyin": "Huānyíng láidào Kēxué Bówùguǎn! Yào jǐ zhāng piào?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Dua tiket: satu anak dan satu dewasa.",
+                            "en": "Two tickets: one child and one adult.",
+                            "zh": "两张票：一张儿童票和一张成人票。",
+                            "pinyin": "Liǎng zhāng piào: yī zhāng értóngpiào hé yī zhāng chéngrénpiào.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya mau makan jeruk.",
+                            "en": "I want to eat an orange.",
+                            "zh": "我想吃橘子。",
+                            "pinyin": "Wǒ xiǎng chī júzi.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ini tiket dan peta bergambarnya. Selamat berkeliling!",
+                        "en": "Here are your tickets and illustrated map. Enjoy!",
+                        "zh": "这是门票和图画地图，祝您参观愉快！",
+                        "pinyin": "Zhè shì ménpiào hé túhuà dìtú, zhù nín cānguān yúkuài!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Meja ini terbuat dari kayu.",
+                            "en": "This table is made of wood.",
+                            "zh": "这张桌子是木头做的。",
+                            "pinyin": "Zhè zhāng zhuōzi shì mùtou zuò de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Terima kasih! Petanya keren sekali.",
+                            "en": "Thank you! The map looks awesome.",
+                            "zh": "谢谢！地图真好看。",
+                            "pinyin": "Xièxie! Dìtú zhēn hǎokàn.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-48",
+            "number": 48,
+            "scenario": "belanja",
+            "title": {
+                "id": "Membeli Kado Teman",
+                "en": "Buying a Friend's Gift",
+                "zh": "给朋友买礼物"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Mau cari kado ulang tahun untuk teman?",
+                        "en": "Looking for a birthday gift for a friend?",
+                        "zh": "想给朋友买生日礼物吗？",
+                        "pinyin": "Xiǎng gěi péngyou mǎi shēngrì lǐwù ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Iya! Temanku suka menggambar.",
+                            "en": "Yes! My friend loves drawing.",
+                            "zh": "是的！我朋友喜欢画画。",
+                            "pinyin": "Shì de! Wǒ péngyou xǐhuan huàhuà.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Hujan baru saja berhenti.",
+                            "en": "The rain just stopped.",
+                            "zh": "雨刚刚停了。",
+                            "pinyin": "Yǔ gānggāng tíng le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Set krayon warna-warni ini cocok sekali!",
+                        "en": "This colorful crayon set is a great match!",
+                        "zh": "这套彩色蜡笔非常适合！",
+                        "pinyin": "Zhè tào cǎisè làbǐ fēicháng shìhé!",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Kucingku suka ikan.",
+                            "en": "My cat likes fish.",
+                            "zh": "我的猫喜欢鱼。",
+                            "pinyin": "Wǒ de māo xǐhuan yú.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Bagus! Tolong dibungkus kertas kado ya.",
+                            "en": "Nice! Please wrap it in gift paper.",
+                            "zh": "很好！请帮我用礼物纸包一下。",
+                            "pinyin": "Hěn hǎo! Qǐng bāng wǒ yòng lǐwùzhǐ bāo yīxià.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-49",
+            "number": 49,
+            "scenario": "belanja",
+            "title": {
+                "id": "Tanya Ukuran Baju",
+                "en": "Asking Shirt Size",
+                "zh": "问衣服尺码"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Suka kaus warna oranye ini?",
+                        "en": "Do you like this orange t-shirt?",
+                        "zh": "喜欢这件橘色T恤吗？",
+                        "pinyin": "Xǐhuan zhè jiàn júsè T-xù ma?",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Suka! Ada ukuran S untuk anak?",
+                            "en": "Yes! Do you have size S for kids?",
+                            "zh": "喜欢！有儿童S码吗？",
+                            "pinyin": "Xǐhuan! Yǒu értóng S mǎ ma?",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Saya sudah makan malam.",
+                            "en": "I already ate dinner.",
+                            "zh": "我已经吃晚饭了。",
+                            "pinyin": "Wǒ yǐjīng chī wǎnfàn le.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Ada! Ini ukuran S, bahannya adem dan lembut.",
+                        "en": "Yes! Here is size S, cool and soft fabric.",
+                        "zh": "有的！这是S码，面料凉爽又柔软。",
+                        "pinyin": "Yǒu de! Zhè shì S mǎ, miànliào liángshuǎng yòu róuruǎn.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Burung berkicau di pohon.",
+                            "en": "Birds chirp in the tree.",
+                            "zh": "小鸟在树上叫。",
+                            "pinyin": "Xiǎoniǎo zài shùshang jiào.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Keren, aku suka! Mari ke kasir.",
+                            "en": "Cool, I love it! Let us go to the cashier.",
+                            "zh": "真棒，我喜欢！我们去结账吧。",
+                            "pinyin": "Zhēn bàng, wǒ xǐhuan! Wǒmen qù jiézhàng ba.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "conv-50",
+            "number": 50,
+            "scenario": "belanja",
+            "title": {
+                "id": "Menyeberang Jalan Aman",
+                "en": "Crossing the Street Safely",
+                "zh": "安全过马路"
+            },
+            "steps": [
+                {
+                    "ai": {
+                        "id": "Kita mau menyeberang ke toko buku di seberang.",
+                        "en": "We want to cross to the bookstore across the street.",
+                        "zh": "我们要过马路去对面的书店。",
+                        "pinyin": "Wǒmen yào guò mǎlù qù duìmiàn de shūdiàn.",
+                        "mood": "happy"
+                    },
+                    "options": [
+                        {
+                            "id": "Tunggu lampu pejalan kaki menyala hijau dulu!",
+                            "en": "Wait for the pedestrian light to turn green first!",
+                            "zh": "先等行人绿灯亮起来！",
+                            "pinyin": "Xiān děng xíngrén lǜdēng liàng qǐlái!",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Tepat sekali! Jawabanmu nyambung dan ramah.",
+                                "en": "Spot on! Your reply fits nicely and sounds friendly.",
+                                "zh": "回答得真棒！非常贴切又友好。"
+                            }
+                        },
+                        {
+                            "id": "Ayo langsung lari saja.",
+                            "en": "Let us just run across.",
+                            "zh": "我们直接跑过去吧。",
+                            "pinyin": "Wǒmen zhíjiē pǎo guòqù ba.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Hmm, kurang nyambung dengan pertanyaannya. Coba lihat pilihan satunya!",
+                                "en": "Hmm, that does not match the question. Try the other option!",
+                                "zh": "嗯，这个和问题不太相关，试试另一个选项吧！"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ai": {
+                        "id": "Pintar! Sekarang sudah hijau, tengok kanan-kiri dulu ya.",
+                        "en": "Smart! It is green now, look left and right first.",
+                        "zh": "真聪明！现在绿灯了，先左右看看哦。",
+                        "pinyin": "Zhēn cōngming! Xiànzài lǜdēng le, xiān zuǒyòu kànkan o.",
+                        "mood": "curious"
+                    },
+                    "options": [
+                        {
+                            "id": "Sepatu ini warna biru.",
+                            "en": "These shoes are blue.",
+                            "zh": "这双鞋是蓝色的。",
+                            "pinyin": "Zhè shuāng xié shì lánsè de.",
+                            "correct": false,
+                            "feedback": {
+                                "id": "Belum pas nih, baca lagi pertanyaannya ya!",
+                                "en": "Not quite yet, read the question again!",
+                                "zh": "还不太对哦，再看一次问题吧！"
+                            }
+                        },
+                        {
+                            "id": "Sudah aman! Yuk berjalan di zebra cross.",
+                            "en": "All safe! Let us walk on the crosswalk.",
+                            "zh": "安全了！我们走斑马线过去。",
+                            "pinyin": "Ānquán le! Wǒmen zǒu bānmǎxiàn guòqù.",
+                            "correct": true,
+                            "feedback": {
+                                "id": "Keren! Kamu mengerti obrolannya dengan sangat baik!",
+                                "en": "Awesome! You understood the conversation really well!",
+                                "zh": "太厉害了！你完全理解了这段对话！"
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

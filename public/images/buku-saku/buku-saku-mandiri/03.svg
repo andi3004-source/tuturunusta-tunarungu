@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Mandi dan cek suhu air">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <path d="M240 120 H410 C455 120 480 150 480 190" stroke="#14294D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M420 190 H540 C540 230 420 230 420 190 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="6"/>
+  <path d="M445 255 L435 310 M480 255 L480 320 M515 255 L525 310" stroke="#0EA5E9" stroke-width="8" stroke-linecap="round" stroke-dasharray="16 14"/>
+  <path d="M300 410 C340 370 420 365 495 375 C520 378 522 405 495 412 L420 420 L340 448 Z" fill="#E8B896" stroke="#14294D" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="590" cy="355" r="46" fill="#10B981" stroke="#14294D" stroke-width="6"/>
+  <path d="M568 355 L584 371 L615 338" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

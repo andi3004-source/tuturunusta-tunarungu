@@ -1,0 +1,554 @@
+[
+    {
+        "id": "m01",
+        "number": 1,
+        "animKey": "m01",
+        "posisi": "Wastafel \/ Kamar mandi",
+        "hitungan": "Sikat 2 menit merata",
+        "fokus": "Kebersihan Gigi",
+        "alt": {
+            "id": "Ilustrasi sikat gigi dengan pasta gigi dan gelas kumur di wastafel.",
+            "en": "Illustration of a toothbrush with toothpaste and a rinsing cup at the sink.",
+            "zh": "洗手台上的牙刷、牙膏和漱口杯插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Menyikat Gigi Mandiri",
+                "ringkasan": "Oleskan pasta gigi secukupnya, sikat gigi bagian depan, samping, dan dalam dengan gerakan memutar lembut.",
+                "petunjuk": "Kumur dengan air bersih dan bilas sikat gigi setelah selesai."
+            },
+            "en": {
+                "judul": "Brushing Teeth Independently",
+                "ringkasan": "Apply a pea-sized amount of toothpaste, then brush front, sides, and inner teeth in gentle circles.",
+                "petunjuk": "Rinse with clean water and wash your toothbrush afterward."
+            },
+            "zh": {
+                "judul": "独立刷牙 (Dúlì shuāyá)",
+                "ringkasan": "挤适量牙膏，用轻柔画圈的方式刷洗门牙、侧面和内侧牙齿。",
+                "petunjuk": "用清水漱口并将牙刷冲洗干净。"
+            }
+        },
+        "steps_id": [
+            "Pegang gagang sikat gigi dengan tangan kanan, lalu raba bagian kepalanya dengan jari tangan kiri untuk memastikan bulu sikat menghadap ke atas.",
+            "Buka tutup kemasan odol dan letakkan tutupnya di tempat yang datar agar tidak jatuh.",
+            "Tempelkan ujung jari telunjuk tangan kiri tepat di pinggir bulu sikat sebagai patokan jarak.",
+            "Dekatkan mulut kemasan odol hingga menyentuh ujung jari telunjukmu, lalu pencet perlahan seukuran biji jagung.",
+            "Tutup kembali kemasan odol sebelum mulai menyikat gigi."
+        ]
+    },
+    {
+        "id": "m02",
+        "number": 2,
+        "animKey": "m02",
+        "posisi": "Rak kamar mandi",
+        "hitungan": "Tandai botol dengan karet",
+        "fokus": "Membedakan Botol",
+        "alt": {
+            "id": "Ilustrasi dua botol berbeda bentuk untuk sabun dan sampo dengan tanda karet pengenal.",
+            "en": "Illustration of two differently shaped bottles for soap and shampoo with a rubber band marker.",
+            "zh": "两个不同形状的沐浴露和洗发水瓶子，其中一瓶带有橡皮筋标记的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Membedakan Sabun & Sampo",
+                "ringkasan": "Gunakan botol berbeda bentuk atau pasang gelang karet pada salah satu botol agar langsung dikenali.",
+                "petunjuk": "Letakkan selalu di posisi rak yang sama setiap hari."
+            },
+            "en": {
+                "judul": "Telling Soap & Shampoo Apart",
+                "ringkasan": "Use different bottle shapes or place a rubber band around one bottle so you can recognize it immediately.",
+                "petunjuk": "Always put both bottles back in the same spot on the shelf."
+            },
+            "zh": {
+                "judul": "区分沐浴露和洗发水 (Qūfēn mùyùlù hé xǐfàshuǐ)",
+                "ringkasan": "使用不同形状的瓶子，或在其中一个瓶子上套橡皮筋以便快速辨认。",
+                "petunjuk": "每次用完都放回架子上相同的位置。"
+            }
+        },
+        "steps_id": [
+            "Ikat satu karet gelang di leher botol sampo hingga terasa jelas saat disentuh jari.",
+            "Biarkan botol sabun cair tetap polos tanpa karet gelang sebagai pembeda.",
+            "Susun kedua botol di rak kamar mandi dengan posisi tetap, misalnya sabun di sebelah kiri dan sampo di sebelah kanan.",
+            "Setiap kali hendak mandi, raba leher botol terlebih dahulu sebelum menekan pompa atau membuka tutupnya.",
+            "Jika ragu, cium sedikit aromanya di telapak tangan sebelum mengoleskannya ke badan atau rambut."
+        ]
+    },
+    {
+        "id": "m03",
+        "number": 3,
+        "animKey": "m03",
+        "posisi": "Kamar mandi",
+        "hitungan": "Cek air dingin dulu",
+        "fokus": "Keamanan Suhu Air",
+        "alt": {
+            "id": "Ilustrasi tangan mengecek suhu air pancuran hangat yang aman sebelum mandi.",
+            "en": "Illustration of a hand checking safe warm shower water temperature before bathing.",
+            "zh": "洗澡前用手背测试温水安全温度的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Mandi & Cek Suhu Air Aman",
+                "ringkasan": "Buka keran air dingin lebih dulu, lalu tambahkan air hangat sedikit demi sedikit sambil dicek dengan punggung tangan.",
+                "petunjuk": "Pastikan lantai tidak licin dan handuk mudah dijangkau."
+            },
+            "en": {
+                "judul": "Bathing & Checking Water Temperature",
+                "ringkasan": "Turn on cold water first, then add warm water gradually while testing with the back of your hand.",
+                "petunjuk": "Keep the floor non-slip and place your towel within easy reach."
+            },
+            "zh": {
+                "judul": "安全洗澡与测水温 (Ānquán xǐzǎo yǔ cè shuǐwēn)",
+                "ringkasan": "先开冷水，再慢慢加入温水，用手背测试水温是否舒适。",
+                "petunjuk": "注意防滑，把毛巾放在伸手可及的地方。"
+            }
+        },
+        "steps_id": [
+            "Raba posisi keran dan pastikan arah putaran air dingin sebelum membukanya perlahan.",
+            "Jika memakai pemanas air, selalu arahkan punggung tangan atau ujung jari ke aliran air terlebih dahulu sebelum membasahi kepala atau tubuh.",
+            "Usapkan sabun secara teratur dari atas ke bawah, mulai dari leher, lengan, dada, punggung, hingga kedua kaki agar tidak ada bagian yang terlewat.",
+            "Bilas seluruh tubuh sambil meraba kulit dengan telapak tangan untuk memastikan tidak ada lagi rasa licin dari sisa sabun.",
+            "Matikan keran hingga rapat, lalu raba gantungan handuk di tempat tetap untuk mengeringkan tubuh sebelum melangkah keluar kamar mandi."
+        ]
+    },
+    {
+        "id": "m04",
+        "number": 4,
+        "animKey": "m04",
+        "posisi": "Meja rias \/ Kamar",
+        "hitungan": "Rapi & hati-hati",
+        "fokus": "Perawatan Diri",
+        "alt": {
+            "id": "Ilustrasi sisir rambut dan pemotong kuku yang rapi di atas meja.",
+            "en": "Illustration of a hair comb and nail clipper neatly arranged.",
+            "zh": "整齐摆放的梳子和指甲剪插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Merapikan Rambut & Kuku",
+                "ringkasan": "Sisir rambut perlahan dari ujung ke pangkal, dan potong kuku setelah mandi saat kuku lebih lunak.",
+                "petunjuk": "Gunakan pemotong kuku dengan tenang dan tidak terlalu pendek."
+            },
+            "en": {
+                "judul": "Grooming Hair & Trimming Nails",
+                "ringkasan": "Comb hair gently from tips to roots, and trim nails after bathing when they are softer.",
+                "petunjuk": "Trim slowly and avoid cutting too close to the skin."
+            },
+            "zh": {
+                "judul": "梳理头发与修剪指甲 (Shūlǐ tóufa yǔ xiūjiǎn zhǐjia)",
+                "ringkasan": "从发梢到发根轻柔梳头，洗完澡指甲变软时再小心修剪。",
+                "petunjuk": "修剪时动作放慢，不要剪得太短。"
+            }
+        },
+        "steps_id": [
+            "Saat menyisir, pegang sisir dengan satu tangan dan ikuti gerakannya dengan telapak tangan yang lain untuk merasakan bagian rambut yang masih kusut.",
+            "Belah rambut menggunakan ujung jari telunjuk dari garis dahi ke belakang agar letak belahan terasa rapi.",
+            "Untuk memotong kuku, duduklah di tempat stabil lalu raba tepi kuku dengan ujung jari tangan lainnya untuk mengukur panjang yang ingin dipotong.",
+            "Selipkan ujung kuku ke rahang gunting kuku sedikit demi sedikit, lalu tekan lembut tanpa terburu-buru agar kulit ujung jari tidak terjepit.",
+            "Setelah selesai, raba tepi kuku untuk memastikan tidak ada ujung tajam yang tersisa."
+        ]
+    },
+    {
+        "id": "m05",
+        "number": 5,
+        "animKey": "m05",
+        "posisi": "Meja makan \/ Dapur",
+        "hitungan": "Tuang perlahan 3\/4 gelas",
+        "fokus": "Menuang Air Tanpa Tumpah",
+        "alt": {
+            "id": "Ilustrasi teko menuangkan air bersih ke dalam gelas secara perlahan dan stabil.",
+            "en": "Illustration of a pitcher pouring clean water steadily into a glass.",
+            "zh": "水壶平稳缓慢地向玻璃杯倒水的插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Menuang Air Tanpa Tumpah",
+                "ringkasan": "Letakkan gelas di permukaan datar, dekatkan moncong teko ke tepi gelas, lalu tuang perlahan sampai tiga perempat penuh.",
+                "petunjuk": "Berhenti menuang sebelum air mencapai bibir gelas."
+            },
+            "en": {
+                "judul": "Pouring Water Without Spilling",
+                "ringkasan": "Place the glass on a flat surface, rest the spout near the rim, and pour slowly until three-quarters full.",
+                "petunjuk": "Stop pouring before the water reaches the top rim."
+            },
+            "zh": {
+                "judul": "平稳倒水不洒漏 (Píngwěn dàoshuǐ bù sǎlòu)",
+                "ringkasan": "把杯子放在平整桌面，壶嘴靠近杯口，缓慢倒至四分之三满。",
+                "petunjuk": "水快到杯口前及时停止。"
+            }
+        },
+        "steps_id": [
+            "Letakkan gelas di atas meja yang datar dan pegang sisi luar gelas dengan tangan kiri.",
+            "Kaitkan sedikit ujung jari telunjuk tangan kiri di bagian dalam bibir gelas, sekitar dua sentimeter dari tepi atas.",
+            "Pegang teko dengan tangan kanan, lalu sentuhkan bibir corong teko secara lembut pada tepi gelas di seberang jarimu.",
+            "Tuang air perlahan sambil mendengarkan perubahan bunyi air yang semakin tinggi dan nyaring.",
+            "Hentikan menuang segera begitu air menyentuh ujung jari telunjukmu."
+        ]
+    },
+    {
+        "id": "m06",
+        "number": 6,
+        "animKey": "m06",
+        "posisi": "Meja makan",
+        "hitungan": "Posisi jam 12, 3, 6, 9",
+        "fokus": "Makan Mandiri Rapi",
+        "alt": {
+            "id": "Ilustrasi piring makan dibagi seperti arah jam 12, 3, 6, dan 9 dengan sendok dan garpu.",
+            "en": "Illustration of a dinner plate mapped like clock positions 12, 3, 6, and 9 with spoon and fork.",
+            "zh": "像时钟12点、3点、6点、9点方向划分的餐盘与勺叉插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Makan Metode Arah Jam",
+                "ringkasan": "Bayangkan piring seperti jam: nasi di angka 6, sayur di angka 12, lauk di angka 3 dan 9 agar mudah dikenali.",
+                "petunjuk": "Letakkan gelas di kanan atas piring supaya tidak tersenggol."
+            },
+            "en": {
+                "judul": "Eating with the Clock-Face Method",
+                "ringkasan": "Imagine your plate as a clock: rice at 6, vegetables at 12, and side dishes at 3 and 9 for easy locating.",
+                "petunjuk": "Place your drink above the top right of the plate."
+            },
+            "zh": {
+                "judul": "时钟方向独立用餐 (Shízhōng fāngxiàng dúlì yòngcān)",
+                "ringkasan": "把餐盘想象成时钟：6点放米饭，12点放蔬菜，3点和9点放配菜。",
+                "petunjuk": "水杯放在餐盘右上方，避免碰倒。"
+            }
+        },
+        "steps_id": [
+            "Letakkan piring di depan tubuhmu dan bayangkan piring itu sebagai permukaan jam dinding.",
+            "Gunakan tata letak tetap atau tanyakan posisi makanan kepada penyaji: nasi di arah jam 6, lauk utama di arah jam 12, dan sayur di arah jam 9 atau jam 3.",
+            "Selalu letakkan gelas minum di arah jam 2 atau kanan atas piring agar tangan tidak tidak sengaja menyenggolnya saat menyendok.",
+            "Pegang sendok di tangan kanan dan garpu di tangan kiri.",
+            "Gunakan punggung garpu sebagai dinding penahan untuk mendorong nasi dan lauk naik ke atas sendok."
+        ]
+    },
+    {
+        "id": "m07",
+        "number": 7,
+        "animKey": "m07",
+        "posisi": "Dapur \/ Meja",
+        "hitungan": "Air hangat aman",
+        "fokus": "Membuat Minuman Hangat",
+        "alt": {
+            "id": "Ilustrasi cangkir teh hangat dengan kantong teh, sendok, dan uap lembut.",
+            "en": "Illustration of a warm mug of tea with a tea bag, spoon, and gentle steam.",
+            "zh": "带有茶包、小勺和柔和热气的温热茶杯插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Membuat Teh \/ Kopi Hangat",
+                "ringkasan": "Masukkan kantong teh atau kopi ke cangkir kokoh di atas meja, tuang air panas perlahan, lalu aduk dengan tenang.",
+                "petunjuk": "Pegang gagang cangkir dan tunggu hangat sebelum diminum."
+            },
+            "en": {
+                "judul": "Making Warm Tea or Coffee Safely",
+                "ringkasan": "Place the tea bag or coffee into a sturdy mug on the counter, pour hot water slowly, and stir gently.",
+                "petunjuk": "Hold the mug by its handle and let it cool slightly before sipping."
+            },
+            "zh": {
+                "judul": "安全冲泡热茶或咖啡 (Ānquán chōngpào rèchá huò kāfēi)",
+                "ringkasan": "将茶包放入桌面稳固杯中，缓慢倒入热水并轻轻搅拌。",
+                "petunjuk": "握住杯柄，待温度适宜后再饮用。"
+            }
+        },
+        "steps_id": [
+            "Letakkan cangkir di atas nampan atau meja dekat bak cuci agar mudah dibersihkan jika menetes.",
+            "Masukkan kantong teh celup dan kaitkan ujung talinya pada gagang cangkir supaya tidak ikut tercelup.",
+            "Ambil gula dengan sendok teh, lalu ratakan permukaannya dengan tepi wadah gula atau jari bersih agar takaran konsisten.",
+            "Jangan mencelupkan jari ke dalam gelas saat menuang air panas. Sebagai gantinya, sentuh dinding luar cangkir dengan punggung tangan kiri untuk merasakan naiknya rasa hangat.",
+            "Tuang air panas perlahan sambil mendengarkan bunyi air dan merasakan berat cangkir bertambah, lalu berhenti saat dinding atas cangkir mulai terasa hangat."
+        ]
+    },
+    {
+        "id": "m08",
+        "number": 8,
+        "animKey": "m08",
+        "posisi": "Meja dapur",
+        "hitungan": "Cuci beras & tekan Cook",
+        "fokus": "Memasak Nasi",
+        "alt": {
+            "id": "Ilustrasi rice cooker dengan lampu indikator merah-hijau dan panci beras.",
+            "en": "Illustration of a rice cooker with clear Cook\/Warm indicator lights and inner pot.",
+            "zh": "带有清晰煮饭与保温指示灯的电饭煲插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Memasak Nasi dengan Rice Cooker",
+                "ringkasan": "Cuci beras, isi air sesuai takaran jari, keringkan luar panci, tutup rapat, lalu tekan tombol Cook.",
+                "petunjuk": "Tunggu lampu indikator berpindah dari Cook ke Warm."
+            },
+            "en": {
+                "judul": "Cooking Rice with a Rice Cooker",
+                "ringkasan": "Rinse the rice, add water to the proper level, wipe the outer pot dry, close the lid, and press Cook.",
+                "petunjuk": "Wait until the indicator light switches from Cook to Warm."
+            },
+            "zh": {
+                "judul": "用电饭煲煮饭 (Yòng diànfànbāo zhǔfàn)",
+                "ringkasan": "淘米加水至合适刻度，擦干内锅外壁，盖好盖子按下煮饭键。",
+                "petunjuk": "等待指示灯从煮饭跳到保温即可。"
+            }
+        },
+        "steps_id": [
+            "Takar beras menggunakan gelas takar bawaan hingga rata di bibir gelas, lalu tuang ke dalam panci.",
+            "Cuci beras dengan air mengalir sambil mengaduknya perlahan dengan tangan, lalu tahan butiran beras dengan telapak tangan di tepi panci saat membuang air cucian.",
+            "Isi air bersih untuk memasak. Tempelkan ujung jari telunjuk tepat di atas permukaan beras yang rata, lalu tuang air hingga setinggi satu ruas pertama jari telunjuk.",
+            "Lap bagian luar dan dasar panci dengan kain kering agar tidak memicu korsleting listrik.",
+            "Masukkan panci ke badan rice cooker, tutup hingga terdengar bunyi klik pengunci, lalu colokkan kabel listrik dengan tangan kering."
+        ]
+    },
+    {
+        "id": "m09",
+        "number": 9,
+        "animKey": "m09",
+        "posisi": "Kamar tidur",
+        "hitungan": "Cek label leher & jahitan",
+        "fokus": "Memakai Baju Rapi",
+        "alt": {
+            "id": "Ilustrasi kaus rapi dengan panah menunjuk label di bagian belakang kerah.",
+            "en": "Illustration of a neat t-shirt with an arrow pointing to the back collar label.",
+            "zh": "整齐T恤衫插图，箭头指向后领口标签位置。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Memakai Baju Tidak Terbalik",
+                "ringkasan": "Periksa label di bagian dalam belakang kerah dan jahitan samping untuk memastikan sisi depan dan luar sudah benar.",
+                "petunjuk": "Label kerah selalu menghadap ke belakang tubuh."
+            },
+            "en": {
+                "judul": "Wearing Clothes the Right Way",
+                "ringkasan": "Check the inner back collar tag and side seams to make sure the front and outside are facing right.",
+                "petunjuk": "The neck tag always goes at the back."
+            },
+            "zh": {
+                "judul": "正确穿衣不穿反 (Zhèngquè chuānyī bù chuānfǎn)",
+                "ringkasan": "检查后领口内侧标签和侧缝，确认正反面与里外无误后再穿。",
+                "petunjuk": "领口标签始终朝向背后。"
+            }
+        },
+        "steps_id": [
+            "Pegang bagian kerah baju dan raba sisi dalamnya untuk mencari label merek kain yang umumnya berada di bagian belakang leher.",
+            "Raba garis jahitan pada bagian bahu dan samping tubuh. Jahitan yang terasa kasar dan menonjol harus berada di sisi dalam yang menempel pada kulit.",
+            "Untuk kemeja berkancing, raba tepi bukaan depan dan kancingkan secara berurutan mulai dari kancing paling bawah atau paling atas satu per satu.",
+            "Setelah seluruh kancing terpasang, raba ujung bawah kiri dan kanan kemeja untuk memastikan panjang keduanya sejajar."
+        ]
+    },
+    {
+        "id": "m10",
+        "number": 10,
+        "animKey": "m10",
+        "posisi": "Lemari pakaian",
+        "hitungan": "Lipat kaus kaki berpasangan",
+        "fokus": "Warna & Pasangan Pakaian",
+        "alt": {
+            "id": "Ilustrasi pakaian warna teratur di gantungan dan sepasang kaus kaki yang dijepit bersama.",
+            "en": "Illustration of color-organized clothes on hangers and a matching pair of socks clipped together.",
+            "zh": "按颜色整齐挂好的衣服和配对夹在一起的袜子插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Warna Pakaian & Kaus Kaki",
+                "ringkasan": "Kelompokkan baju menurut warna di lemari dan satukan kaus kaki berpasangan saat melipat agar selalu serasi.",
+                "petunjuk": "Gunakan penjepit atau lipat bersama segera setelah dicuci."
+            },
+            "en": {
+                "judul": "Matching Colors & Socks",
+                "ringkasan": "Group clothes by color in the closet and fold matching socks together right after laundry.",
+                "petunjuk": "Clip or fold pairs together so they never get mixed up."
+            },
+            "zh": {
+                "judul": "搭配衣物颜色与袜子 (Dāpèi yīwù yánsè yǔ wàzi)",
+                "ringkasan": "在衣柜里按颜色分类收纳衣物，洗完后将成对袜子折叠在一起。",
+                "petunjuk": "用袜夹或成对收纳，方便拿取。"
+            }
+        },
+        "steps_id": [
+            "Kelompokkan baju di lemari berdasarkan warna atau fungsi dari kiri ke kanan, misalnya warna gelap di sisi kiri dan warna terang di sisi kanan.",
+            "Untuk baju yang bentuknya sama tetapi berbeda warna, pasang satu peniti kecil di label dalam untuk warna hitam, dua peniti untuk warna biru, dan biarkan polos untuk warna putih.",
+            "Setelah mencuci kaus kaki, langsung satukan setiap pasang dengan menggulung ujungnya bersamaan atau menjepitnya dengan klip plastik sebelum dimasukkan ke laci.",
+            "Raba jenis bahan kain seperti katun tipis, kemeja kaku, atau sweter tebal untuk mengenali kecocokan pakaian dengan cuaca atau acara."
+        ]
+    },
+    {
+        "id": "m11",
+        "number": 11,
+        "animKey": "m11",
+        "posisi": "Rak sepatu \/ Pintu",
+        "hitungan": "Cek lengkung kiri & kanan",
+        "fokus": "Memakai Sepatu Benar",
+        "alt": {
+            "id": "Ilustrasi sepasang sepatu kiri dan kanan tertata rapi menghadap ke depan.",
+            "en": "Illustration of a neat pair of left and right shoes aligned facing forward.",
+            "zh": "整齐朝前摆放的左右一双运动鞋插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Menata & Memakai Sepatu",
+                "ringkasan": "Rapatkan kedua sepatu sejajar; sisi melengkung ke dalam berada di tengah untuk memastikan kanan dan kiri tepat.",
+                "petunjuk": "Tata sepatu berpasangan di rak setelah pulang."
+            },
+            "en": {
+                "judul": "Arranging & Wearing Shoes Correctly",
+                "ringkasan": "Place both shoes side by side; the inner curved arches face each other so left and right match.",
+                "petunjuk": "Keep pairs neatly aligned on the shoe rack."
+            },
+            "zh": {
+                "judul": "整理并正确穿鞋 (Zhěnglǐ bìng zhèngquè chuānxié)",
+                "ringkasan": "将两只鞋并排摆放，内侧弧度相对即可分辨左右脚。",
+                "petunjuk": "回家后将鞋子成对整齐放回鞋架。"
+            }
+        },
+        "steps_id": [
+            "Selalu letakkan sepatu berpasangan secara berdampingan di rak yang sama segera setelah pulang.",
+            "Sebelum memakai, raba lengkungan sol bagian dalam sepatu. Sisi yang melengkung masuk ke dalam selalu menghadap ke tengah di antara kedua kaki.",
+            "Masukkan ujung jari ke bagian dalam sepatu terlebih dahulu untuk memastikan tidak ada benda asing atau lipatan alas kaki.",
+            "Jika sepatu bertali, tarik kedua ujung tali hingga terasa pas di punggung kaki, lalu buat simpul pita ganda agar tali tidak mudah lepas saat berjalan."
+        ]
+    },
+    {
+        "id": "m12",
+        "number": 12,
+        "animKey": "m12",
+        "posisi": "Dompet terpisah",
+        "hitungan": "Susun dari kecil ke besar",
+        "fokus": "Mengenali Uang Rupiah",
+        "alt": {
+            "id": "Ilustrasi beberapa lembar uang kertas Rupiah tersusun rapi menurut warna dan ukuran di dompet.",
+            "en": "Illustration of Rupiah banknotes neatly sorted by color and size inside a wallet.",
+            "zh": "在钱包里按颜色和面额整齐排列的印尼盾纸币插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Mengenali Uang Kertas Rupiah",
+                "ringkasan": "Kenali warna, ukuran, dan angka nominal uang kertas, lalu susun rapi di sekat dompet berbeda.",
+                "petunjuk": "Pisahkan pecahan kecil dan pecahan besar di dompet."
+            },
+            "en": {
+                "judul": "Recognizing Rupiah Banknotes",
+                "ringkasan": "Identify notes by color, size, and printed numbers, then organize them into separate wallet sections.",
+                "petunjuk": "Keep smaller and larger denominations in separate slots."
+            },
+            "zh": {
+                "judul": "辨认印尼盾纸币 (Biànrèn Yìnnídùn zhǐbì)",
+                "ringkasan": "通过颜色、大小和面额数字辨认纸币，并在钱包中分格整理。",
+                "petunjuk": "把小额和大额纸币分开放置更清晰。"
+            }
+        },
+        "steps_id": [
+            "Raba tepi kanan dan kiri permukaan uang kertas untuk merasakan kode tunanetra berupa pasangan garis timbul pendek.",
+            "Kenali pola garis timbulnya: semakin sedikit jumlah pasangan garis pada tepi uang, umumnya semakin besar nominalnya, dan perhatikan juga perbedaan panjang lembaran uang.",
+            "Bandingkan ukuran panjang uang baru dengan satu lembar uang acuan yang sudah pasti kamu ketahui nominalnya.",
+            "Atur dompet dengan sistem lipatan tetap: uang pecahan kecil dibiarkan terbuka rata di sekat depan, pecahan menengah dilipat dua di sekat tengah, dan pecahan besar dilipat dua dengan posisi menghadap khusus di sekat belakang.",
+            "Saat menerima kembalian, luangkan waktu sejenak untuk meraba dan menyusunnya ke sekat dompet yang benar sebelum meninggalkan kasir."
+        ]
+    },
+    {
+        "id": "m13",
+        "number": 13,
+        "animKey": "m13",
+        "posisi": "Ponsel pintar",
+        "hitungan": "Teks besar & notifikasi visual",
+        "fokus": "Aksesibilitas Ponsel",
+        "alt": {
+            "id": "Ilustrasi ponsel pintar dengan tampilan ikon besar, teks jelas, dan notifikasi visual.",
+            "en": "Illustration of a smartphone displaying large clear icons, readable text, and visual notifications.",
+            "zh": "显示大图标、清晰文字和视觉通知的智能手机插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Menggunakan Ponsel Pintar",
+                "ringkasan": "Atur ukuran teks yang nyaman, aktifkan subtitel\/notifikasi visual atau pembaca layar sesuai kebutuhanmu.",
+                "petunjuk": "Susun aplikasi penting di layar utama agar mudah ditemukan."
+            },
+            "en": {
+                "judul": "Using a Smartphone Accessibly",
+                "ringkasan": "Set comfortable text size and turn on captions, visual alerts, or screen reader as needed.",
+                "petunjuk": "Keep essential apps neatly arranged on the home screen."
+            },
+            "zh": {
+                "judul": "无障碍使用智能手机 (Wúzhàng'ài shǐyòng zhìnéng shǒujī)",
+                "ringkasan": "调整舒适的字体大小，按需开启字幕、视觉提醒或屏幕朗读功能。",
+                "petunjuk": "把常用应用整齐放在主屏幕。"
+            }
+        },
+        "steps_id": [
+            "Tempelkan satu jari di layar untuk mendengarkan nama ikon atau tombol yang sedang disentuh.",
+            "Geser satu jari ke kanan untuk berpindah ke menu berikutnya, atau geser ke kiri untuk kembali ke menu sebelumnya.",
+            "Setelah pembaca layar menyebutkan menu yang diinginkan, ketuk layar dua kali dengan cepat di mana saja untuk membukanya.",
+            "Gunakan dua jari sekaligus saat ingin menggulir halaman ke atas, ke bawah, ke kiri, atau ke kanan.",
+            "Manfaatkan fitur dikte suara pada papan ketik atau asisten suara untuk mengirim pesan, menelepon, dan mengatur alarm dengan cepat."
+        ]
+    },
+    {
+        "id": "m14",
+        "number": 14,
+        "animKey": "m14",
+        "posisi": "Dalam rumah & tangga",
+        "hitungan": "Pegang pegangan tangga",
+        "fokus": "Keselamatan Berjalan",
+        "alt": {
+            "id": "Ilustrasi tangga rumah yang rapi dan terang dengan pegangan tangan yang kokoh.",
+            "en": "Illustration of clean, well-lit indoor stairs with a sturdy handrail.",
+            "zh": "整洁明亮且带有稳固扶手的室内楼梯插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Berjalan Aman di Rumah & Tangga",
+                "ringkasan": "Jaga jalur jalan bebas barang berserakan, nyalakan lampu saat gelap, dan pegang pegangan tangga saat naik turun.",
+                "petunjuk": "Melangkah pelan dan pastikan seluruh telapak kaki menapak."
+            },
+            "en": {
+                "judul": "Walking Safely Indoors & on Stairs",
+                "ringkasan": "Keep walkways clear of clutter, use good lighting, and hold the handrail when going up or down stairs.",
+                "petunjuk": "Step steadily and place your full foot on each step."
+            },
+            "zh": {
+                "judul": "室内与楼梯安全行走 (Shìnèi yǔ lóutī ānquán xíngzǒu)",
+                "ringkasan": "保持通道无杂物、光线充足，上下楼梯时稳稳扶住扶手。",
+                "petunjuk": "放慢脚步，每一步踩稳台阶。"
+            }
+        },
+        "steps_id": [
+            "Saat berjalan di ruangan yang kurang dikenal, gunakan teknik pelindung atas: angkat satu lengan setinggi bahu menyilang di depan wajah dengan telapak tangan menghadap ke depan untuk melindungi kepala dari pintu atau lemari.",
+            "Gunakan teknik pelindung bawah secara bersamaan: julurkan tangan lainnya lurus menyilang di depan pinggul dengan punggung tangan menghadap ke depan untuk mendeteksi tepi meja atau kursi.",
+            "Biasakan seluruh anggota rumah menjaga pintu selalu terbuka penuh atau tertutup penuh, tidak dibiarkan terbuka setengah.",
+            "Saat akan menaiki atau menuruni tangga, pegang susuran tangga terlebih dahulu dan sentuhkan ujung kaki pada tepi anak tangga pertama sebelum melangkah.",
+            "Hitung jumlah anak tangga di rumah sendiri agar kamu tahu persis kapan langkah terakhir tiba di lantai datar."
+        ]
+    },
+    {
+        "id": "m15",
+        "number": 15,
+        "animKey": "m15",
+        "posisi": "Kotak obat & jadwal",
+        "hitungan": "Pagi · Siang · Malam",
+        "fokus": "Obat & Jadwal Harian",
+        "alt": {
+            "id": "Ilustrasi kotak obat harian bertanda pagi, siang, malam dan kalender jadwal rapi.",
+            "en": "Illustration of a daily pill organizer marked morning, noon, night with a neat schedule.",
+            "zh": "标有早、中、晚的每日药盒与整齐日程表插图。"
+        },
+        "translations": {
+            "id": {
+                "judul": "Menyiapkan Obat & Jadwal Harian",
+                "ringkasan": "Gunakan kotak obat bersekat pagi–siang–malam dan pasang pengingat getar\/visual agar jadwal selalu teratur.",
+                "petunjuk": "Periksa aturan minum obat bersama keluarga atau pendamping."
+            },
+            "en": {
+                "judul": "Organizing Medicine & Daily Schedule",
+                "ringkasan": "Use a morning–noon–night pill box and set vibration or visual reminders to stay on schedule.",
+                "petunjuk": "Double-check dosages together with family or a caregiver."
+            },
+            "zh": {
+                "judul": "整理药品与每日日程 (Zhěnglǐ yàopǐn yǔ měirì rìchéng)",
+                "ringkasan": "使用分早中晚的药盒，并设置震动或视觉提醒以按时服药。",
+                "petunjuk": "可与家人或照护者一起核对用药说明。"
+            }
+        },
+        "steps_id": [
+            "Minta bantuan apoteker atau pendamping saat pertama kali menerima obat untuk memisahkan dosis pagi, siang, dan malam ke dalam sekat kotak obat berurutan dari kiri ke kanan.",
+            "Untuk obat dalam botol sirup atau tetes, bedakan botol minum pagi dengan satu karet gelang dan botol minum malam dengan dua karet gelang.",
+            "Pasang alarm berlabel suara di ponsel sesuai jam minum obat, misalnya diberi nama alarm Minum Obat Pagi.",
+            "Saat mengambil pil dari sekat kotak obat, tuangkan ke atas telapak tangan kiri di atas meja agar tidak terjatuh ke lantai.",
+            "Segera tutup kembali sekat kotak obat yang sudah diminum supaya kamu bisa meraba sekat mana yang masih terisi untuk jadwal berikutnya."
+        ]
+    }
+]

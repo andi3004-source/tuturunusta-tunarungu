@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Menuang air tanpa tumpah">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="150" y="460" width="500" height="24" rx="12" fill="#14294D"/>
+  <path d="M230 160 H370 L395 290 H210 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="6" stroke-linejoin="round" transform="rotate(22 300 230)"/>
+  <path d="M382 248 C430 260 458 310 462 390" stroke="#0EA5E9" stroke-width="14" stroke-linecap="round"/>
+  <path d="M410 310 H540 L525 460 H425 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M420 365 H530 L522 454 H428 Z" fill="#BAE6FD"/>
+  <path d="M555 365 H595" stroke="#F97316" stroke-width="8" stroke-linecap="round"/>
+</svg>

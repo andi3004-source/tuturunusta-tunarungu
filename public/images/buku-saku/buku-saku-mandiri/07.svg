@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Membuat teh atau kopi hangat">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="180" y="455" width="440" height="24" rx="12" fill="#14294D"/>
+  <rect x="270" y="245" width="210" height="210" rx="32" fill="#FFFFFF" stroke="#14294D" stroke-width="7"/>
+  <path d="M480 285 C540 285 540 395 480 395" stroke="#14294D" stroke-width="16" stroke-linecap="round"/>
+  <rect x="292" y="280" width="166" height="50" rx="14" fill="#F97316"/>
+  <line x1="375" y1="245" x2="375" y2="345" stroke="#14294D" stroke-width="5"/>
+  <rect x="355" y="345" width="40" height="46" rx="8" fill="#FEF3C7" stroke="#14294D" stroke-width="4"/>
+  <path d="M325 210 C325 180 345 175 345 145 M375 205 C375 175 395 170 395 140 M425 210 C425 180 445 175 445 145" stroke="#F97316" stroke-width="7" stroke-linecap="round"/>
+</svg>

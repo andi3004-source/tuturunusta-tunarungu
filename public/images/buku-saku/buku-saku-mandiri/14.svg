@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Berjalan aman di rumah dan tangga">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <path d="M190 460 H290 V390 H390 V320 H490 V250 H610 V460 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="7" stroke-linejoin="round"/>
+  <line x1="185" y1="345" x2="595" y2="145" stroke="#F97316" stroke-width="16" stroke-linecap="round"/>
+  <line x1="240" y1="390" x2="240" y2="318" stroke="#14294D" stroke-width="8"/>
+  <line x1="440" y1="320" x2="440" y2="222" stroke="#14294D" stroke-width="8"/>
+  <line x1="560" y1="250" x2="560" y2="162" stroke="#14294D" stroke-width="8"/>
+  <circle cx="560" cy="115" r="24" fill="#FEF08A" stroke="#14294D" stroke-width="5"/>
+</svg>

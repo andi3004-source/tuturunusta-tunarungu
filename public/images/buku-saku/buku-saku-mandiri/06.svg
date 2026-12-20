@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Makan metode arah jam">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <circle cx="400" cy="315" r="165" fill="#FFFFFF" stroke="#14294D" stroke-width="8"/>
+  <circle cx="400" cy="315" r="130" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="4" stroke-dasharray="10 10"/>
+  <circle cx="400" cy="225" r="36" fill="#10B981" stroke="#14294D" stroke-width="5"/>
+  <circle cx="400" cy="400" r="42" fill="#FFFFFF" stroke="#14294D" stroke-width="5"/>
+  <circle cx="488" cy="315" r="34" fill="#F97316" stroke="#14294D" stroke-width="5"/>
+  <circle cx="312" cy="315" r="34" fill="#FBBF24" stroke="#14294D" stroke-width="5"/>
+  <rect x="165" y="210" width="20" height="210" rx="10" fill="#14294D"/>
+  <rect x="615" y="210" width="20" height="210" rx="10" fill="#14294D"/>
+  <circle cx="595" cy="145" r="38" fill="#BAE6FD" stroke="#14294D" stroke-width="6"/>
+</svg>

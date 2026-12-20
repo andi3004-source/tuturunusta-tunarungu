@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Merapikan rambut dan kuku">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="180" y="210" width="240" height="58" rx="20" fill="#F97316" stroke="#14294D" stroke-width="6"/>
+  <path d="M210 268 V340 M240 268 V340 M270 268 V340 M300 268 V340 M330 268 V340 M360 268 V340 M390 268 V340" stroke="#14294D" stroke-width="8" stroke-linecap="round"/>
+  <rect x="475" y="220" width="150" height="64" rx="32" fill="#FFFFFF" stroke="#14294D" stroke-width="6" transform="rotate(20 550 252)"/>
+  <rect x="480" y="320" width="145" height="42" rx="21" fill="#14294D"/>
+  <circle cx="595" cy="341" r="10" fill="#F97316"/>
+</svg>

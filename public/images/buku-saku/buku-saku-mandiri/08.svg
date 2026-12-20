@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Memasak nasi dengan rice cooker">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="230" y="210" width="340" height="250" rx="44" fill="#FFFFFF" stroke="#14294D" stroke-width="7"/>
+  <path d="M245 210 C275 150 525 150 555 210 Z" fill="#14294D"/>
+  <rect x="355" y="135" width="90" height="24" rx="12" fill="#F97316" stroke="#14294D" stroke-width="5"/>
+  <rect x="315" y="315" width="170" height="90" rx="20" fill="#F8FAFC" stroke="#14294D" stroke-width="5"/>
+  <circle cx="360" cy="360" r="20" fill="#F97316" stroke="#14294D" stroke-width="4"/>
+  <circle cx="440" cy="360" r="20" fill="#10B981" stroke="#14294D" stroke-width="4"/>
+  <rect x="270" y="460" width="50" height="18" rx="9" fill="#14294D"/>
+  <rect x="480" y="460" width="50" height="18" rx="9" fill="#14294D"/>
+</svg>

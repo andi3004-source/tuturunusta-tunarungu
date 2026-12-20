@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none" role="img" aria-label="Menata dan memakai sepatu">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <circle cx="650" cy="120" r="90" fill="#FFEDD5" opacity="0.7"/>
+  <circle cx="150" cy="490" r="80" fill="#E0F2FE" opacity="0.75"/>
+  <rect x="140" y="455" width="520" height="24" rx="12" fill="#14294D"/>
+  <path d="M185 305 C215 265 275 265 305 315 L360 355 C385 372 385 425 355 435 H185 C165 435 165 330 185 305 Z" fill="#FFFFFF" stroke="#14294D" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M190 412 H365" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M615 305 C585 265 525 265 495 315 L440 355 C415 372 415 425 445 435 H615 C635 435 635 330 615 305 Z" fill="#14294D" stroke="#14294D" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M435 412 H610" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+</svg>
